@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>跨学科研究纲领的 O–G–T 三轴结构对照｜技本·核展论 CORE-v6 R16</title><link rel="canonical" href="https://technocentrics.com/jiben-core-unfolding/preprints/core-v6-r16-h-l3/">
+<style>
+  :root { --bg:#070b14; --bg-elev:#0e1526; --bg-card:rgba(17,25,44,.82); --stripe:rgba(148,163,184,.05); --text:#e2e8f0; --muted:#94a3b8; --heading:#f8fafc; --border:rgba(148,163,184,.18); --accent:#38bdf8; --accent2:#818cf8; --accent3:#2dd4bf; --code-bg:rgba(56,189,248,.12); --code-text:#7dd3fc; }
+  [data-theme="light"] { --bg:#f8fafc; --bg-elev:#fff; --bg-card:rgba(255,255,255,.94); --stripe:rgba(15,23,42,.03); --text:#1e293b; --muted:#64748b; --heading:#0f172a; --border:rgba(15,23,42,.12); --accent:#0284c7; --accent2:#4f46e5; --accent3:#0d9488; --code-bg:rgba(2,132,199,.09); --code-text:#0369a1; }
+  * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",sans-serif; background:var(--bg); color:var(--text); line-height:1.78; font-size:15.5px; background-image:radial-gradient(ellipse 80% 50% at 20% -10%,rgba(56,189,248,.12),transparent),radial-gradient(ellipse 60% 45% at 85% 5%,rgba(129,140,248,.11),transparent); background-attachment:fixed; }
+  #progress { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3)); z-index:1000; }
+  .topbar { position:sticky; top:0; z-index:900; backdrop-filter:blur(14px); background:color-mix(in srgb,var(--bg) 80%,transparent); border-bottom:1px solid var(--border); padding:.7rem 1.8rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+  .brand { font-weight:700; font-size:.92rem; color:var(--heading); display:flex; align-items:center; gap:.6rem; }
+  .brand-dot { width:9px; height:9px; border-radius:50%; background:linear-gradient(90deg,var(--accent),var(--accent2)); }
+  .pill-btn { border:1px solid var(--border); background:var(--bg-card); color:var(--text); padding:.36rem .85rem; border-radius:999px; font-size:.82rem; cursor:pointer; }
+  .pill-btn:hover, .pill-btn.active { border-color:var(--accent); color:var(--accent); }
+  .layout { max-width:1360px; margin:0 auto; display:grid; grid-template-columns:265px minmax(0,1fr); gap:2rem; padding:2rem 1.6rem 5rem; align-items:start; }
+  .sidebar { position:sticky; top:4.5rem; max-height:calc(100vh - 6rem); overflow-y:auto; background:var(--bg-card); border:1px solid var(--border); border-radius:16px; padding:1.1rem .9rem; }
+  .sidebar-title { font-size:.73rem; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); margin:0 0 .7rem .45rem; font-weight:700; }
+  .toc-link { display:block; text-decoration:none; color:var(--muted); padding:.32rem .55rem; border-radius:8px; font-size:.83rem; border-left:2px solid transparent; }
+  .toc-h2 { font-weight:600; margin-top:.15rem; } .toc-h3 { padding-left:1.2rem; font-size:.78rem; }
+  .toc-link:hover, .toc-link.active { color:var(--accent); background:rgba(56,189,248,.1); border-left-color:var(--accent); }
+  .hero { background:var(--bg-card); border:1px solid var(--border); border-radius:20px; padding:2.2rem 2.4rem; margin-bottom:1.8rem; position:relative; overflow:hidden; }
+  .hero::before { content:""; position:absolute; inset:0 0 auto 0; height:4px; background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3)); }
+  .hero h1 { margin:.3rem 0 .6rem; font-size:clamp(1.45rem,2.3vw,2rem); color:var(--heading); line-height:1.32; }
+  .hero-en { margin:0 0 1.2rem; color:var(--muted); font-style:italic; font-size:.94rem; }
+  .kpi-row { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.85rem; }
+  .kpi { background:var(--bg-elev); border:1px solid var(--border); border-radius:12px; padding:.8rem .95rem; }
+  .kpi-v { font-size:1.15rem; font-weight:800; color:var(--accent); }
+  .kpi-l { font-size:.75rem; color:var(--muted); margin-top:.2rem; }
+  .filter-bar { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; margin:1.2rem 0 0; padding-top:1rem; border-top:1px solid var(--border); font-size:.82rem; color:var(--muted); }
+  .article { background:var(--bg-card); border:1px solid var(--border); border-radius:20px; padding:2.2rem 2.5rem; }
+  .article h2 { margin:2.4rem 0 .9rem; padding-bottom:.5rem; border-bottom:1px solid var(--border); font-size:1.38rem; color:var(--heading); scroll-margin-top:5rem; }
+  .article h3 { margin:1.6rem 0 .6rem; font-size:1.1rem; color:var(--accent); scroll-margin-top:5rem; }
+  .article code { background:var(--code-bg); color:var(--code-text); padding:.1rem .38rem; border-radius:6px; font-size:.87em; }
+  .table-wrap { overflow-x:auto; margin:1.2rem 0; border:1px solid var(--border); border-radius:12px; background:var(--bg-elev); }
+  table { width:100%; border-collapse:collapse; font-size:.84rem; line-height:1.52; }
+  thead th { position:sticky; top:0; background:color-mix(in srgb,var(--bg-elev) 90%,var(--accent) 10%); color:var(--heading); font-weight:700; text-align:left; padding:.7rem .75rem; border-bottom:1px solid var(--border); }
+  tbody td { padding:.62rem .75rem; border-bottom:1px solid var(--border); vertical-align:top; }
+  tbody tr:nth-child(even) { background:var(--stripe); }
+  td.hl-cell { background:rgba(56,189,248,.18) !important; color:var(--heading); font-weight:700; }
+  @media (max-width:1040px) { .layout { grid-template-columns:1fr; } .sidebar { display:none; } .kpi-row { grid-template-columns:repeat(2,1fr); } }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="topbar">
+  <div class="brand"><span class="brand-dot"></span><span>技本·核展论 CORE-v6 R16 · O–G–T 零自评结构对照</span></div>
+  <button class="pill-btn" id="theme-btn">☀️ 切换浅色</button>
+</header>
+<div class="layout">
+  <aside class="sidebar"><div class="sidebar-title">导航 · Contents</div><nav><a class="toc-link toc-h2" href="#摘要">摘要</a><a class="toc-link toc-h2" href="#abstract">Abstract</a><a class="toc-link toc-h2" href="#一引言与比较方法">一、引言与比较方法</a><a class="toc-link toc-h2" href="#二分轴文献对照o-轴g-轴t-轴与社会历史赛道">二、分轴文献对照：O
+轴、G 轴、T 轴与社会历史赛道</a><a class="toc-link toc-h3" href="#o-轴本体与跨载体个体化">2.1 O 轴（本体与跨载体个体化）</a><a class="toc-link toc-h3" href="#g-轴有费生成历史库与开放式新颖性">2.2 G
+轴（有费生成、历史库与开放式新颖性）</a><a class="toc-link toc-h3" href="#t-轴完整寿命分布评价与目的论边界">2.3 T
+轴（完整寿命分布评价与目的论边界）</a><a class="toc-link toc-h2" href="#三带状态标注的结构对照索引表">三、带状态标注的结构对照索引表</a><a class="toc-link toc-h2" href="#四讨论对照边界r16-证据口径与下一步独立复核">四、讨论：对照边界、R16
+证据口径与下一步独立复核</a><a class="toc-link toc-h2" href="#参考文献references">参考文献（References）</a><a class="toc-link toc-h2" href="#附录-a参考文献核验状态声明诚实登记">附录
+A：参考文献核验状态声明（诚实登记）</a></nav></aside>
+  <main>
+    <section class="hero">
+      <div style="font-size:.74rem;font-weight:700;letter-spacing:.1em;color:var(--accent);text-transform:uppercase;">H-L3 · CORE-v6 R16 / TCA6 v6.20</div>
+      <h1>跨学科研究纲领的 O–G–T 三轴结构对照：技本·核展论与竞争性本体论、生成论及目的论的文献审查</h1>
+      <p class="hero-en">An O–G–T Axis-Decoupled Structural Comparison of Cross-Disciplinary Research Programmes</p>
+      <div class="kpi-row">
+        <div class="kpi"><div class="kpi-v">逐轴文献对照</div><div class="kpi-l">按代表来源和六类证据状态呈现</div></div>
+        <div class="kpi"><div class="kpi-v">1,180 / 222</div><div class="kpi-l">TCA6.20 内部结果 / 43 接口去重关联定理</div></div>
+        <div class="kpi"><div class="kpi-v">Lean: pending</div><div class="kpi-l">公开 Lean 4 快照待发布 · 经验保持 OPEN</div></div>
+        <div class="kpi"><div class="kpi-v">31 篇原典</div><div class="kpi-l">条目身份已核对 · 独立重编码开放</div></div>
+      </div>
+      <p><a href="%E6%8A%80%E6%9C%AC%C2%B7%E6%A0%B8%E5%B1%95%E8%AE%BA_CORE-v6-R16_O-G-T%E4%B8%89%E8%BD%B4%E4%B8%8E%E7%AB%9E%E4%BA%89%E6%80%A7%E5%A4%A7%E4%B8%80%E7%BB%9F%E7%90%86%E8%AE%BA%E5%85%A8%E6%96%B9%E4%BD%8D%E6%AF%94%E8%BE%83%E8%AF%84%E4%BC%B0_20261210.pdf">中文 PDF</a> · <a href="%E6%8A%80%E6%9C%AC%C2%B7%E6%A0%B8%E5%B1%95%E8%AE%BA_CORE-v6-R16_O-G-T%E4%B8%89%E8%BD%B4%E4%B8%8E%E7%AB%9E%E4%BA%89%E6%80%A7%E5%A4%A7%E4%B8%80%E7%BB%9F%E7%90%86%E8%AE%BA%E5%85%A8%E6%96%B9%E4%BD%8D%E6%AF%94%E8%BE%83%E8%AF%84%E4%BC%B0_20261210.md">中文 Markdown</a> · <a href="Jiben_Core_Unfolding_Theory_OGT_Comparative_Assessment_R16_EN_20261210.pdf">English PDF</a> · <a href="Jiben_Core_Unfolding_Theory_OGT_Comparative_Assessment_R16_EN_20261210.md">English Markdown</a> · <a href="https://doi.org/10.5281/zenodo.25062042">版本 DOI</a> · <a href="https://doi.org/10.5281/zenodo.25061170">基础预印本 H‑L2</a></p>
+      <div class="filter-bar">
+        <span>表格六态高亮筛选：</span>
+        <button class="pill-btn active" data-filter="">全部显示</button>
+        <button class="pill-btn" data-filter="支持">支持</button>
+        <button class="pill-btn" data-filter="窄域/外挂">窄域/外挂</button>
+        <button class="pill-btn" data-filter="尚未完成">尚未完成</button>
+        <button class="pill-btn" data-filter="不适用">不适用</button>
+        <button class="pill-btn" data-filter="原典明确排除">原典明确排除</button>
+        <button class="pill-btn" data-filter="待核实">待核实</button>
+      </div>
+    </section>
+    <article class="article">
+<p><strong>英文标题</strong>：<em>An O–G–T Axis-Decoupled Structural
+Comparison of Cross-Disciplinary Research Programmes: Jiben
+Core-Unfolding Theory (CORE-v6 R16 / TCA6 v6.20) Alongside Rival
+Ontologies, Generative Frameworks, and Teleologies</em></p>
+<p><strong>作者</strong>：HUANG Man（Independent Researcher, Shanghai,
+China；ORCID: <a
+href="https://orcid.org/0009-0003-3809-5105">0009-0003-3809-5105</a>）<br />
+<strong>对齐研究对象基线</strong>：<code>CORE-v6 R16 / TCA6 v6.20</code>（<code>baseline_effective_date: 2026-12-07</code>；<code>manuscript_date: 2026-12-10</code>；内部登记
+1,180 条条件结果，43 个顶层薄接口跨接口去重关联 222 条定理；公开 Lean 4
+构建快照 <code>pending</code>）<br />
+<strong>文稿层级与状态</strong>：<code>HUMAN-TRACK H-L3 COMPARATIVE STRUCTURAL AUDIT / NOT-CORE / NON-AUTHORITATIVE / NOT-FROZEN / H-L3-INDEPENDENT-RELEASE / EMPIRICAL-OPEN / NO-SUBMISSION-AUTHORIZATION</code><br />
+<strong>版本 DOI</strong> · <a
+href="https://doi.org/10.5281/zenodo.25062042">10.5281/zenodo.25062042</a>
+· <a
+href="https://technocentrics.com/jiben-core-unfolding/preprints/core-v6-r16-h-l3/">官网交互页</a>
+· 许可 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY
+4.0</a></p>
+<hr />
+<h2 id="摘要">摘要</h2>
+<p>本文考察各跨学科研究纲领怎样界定跨载体身份（O
+轴）、记录显式资源代价下的实际生成与历史库（G
+轴），并比较不同策略下的完整存续分布（T 轴）。本文依据各纲领的公开原典与
+2024–2026
+年前沿文献，围绕<strong>本体论（O）</strong>、<strong>生成论（G）</strong>、<strong>目的与评价论（T）</strong>及<strong>跨学科社会历史赛道</strong>，将<strong>技本·核展论</strong>（<em>Jiben
+Core-Unfolding
+Theory</em>，<code>CORE-v6 R16 / TCA6 v6.20</code>）与主要竞争纲领展开逐轴文献对照。</p>
+<p>对技本·核展论，本文记录其已提出的形式条件与非蕴含防火墙，同时如实登记其非工程域
+<code>TechCore</code> 识别粒度、跨尺度运输桥
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Φ</mi><mrow><mi mathvariant="normal">Γ</mi><mo>→</mo><mi>U</mi></mrow></msub><annotation encoding="application/x-tex">\Phi_{\Gamma\to U}</annotation></semantics></math>、单一宇宙
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>0</mn></msub><annotation encoding="application/x-tex">T_0</annotation></semantics></math>
+测度、公开 Lean
+构建复现以及双域样本外实证仍待完成的环节。结合组装理论（Sharma et al.,
+2023; Hazen et al., 2024; Abrahão et al., 2024; Jaeger,
+2024）、自由能原理（Friston, 2010; Nave, 2025）、构造者理论（Deutsch,
+2013; Deutsch &amp; Marletto, 2025/2026）与开放式文化演化（Morgan &amp;
+Feldman, 2025; Winters &amp; Charbonneau,
+2026）的最新交锋，本文按文献、适用域和证据状态组织对照。</p>
+<p><strong>关键词</strong>：技本·核展论；O–G–T
+三轴；跨学科研究纲领；结构对照；目的评价泛函；科学多元主义</p>
+<hr />
+<h2 id="abstract">Abstract</h2>
+<p>This paper examines how competing cross-disciplinary research
+programmes individuate objects across substrates (O-axis), account for
+actual generation and historical libraries under explicit resource costs
+(G-axis), and evaluate survival outcomes using full lifetime
+distributions (T-axis). To eliminate author self-scoring bias and
+cross-scale incommensurability, this manuscript abstains entirely from
+numerical author scores, rankings, or cross-panel subtractions. Instead,
+it conducts a citation-anchored structural audit comparing <strong>Jiben
+Core-Unfolding Theory</strong> (<code>CORE-v6 R16 / TCA6 v6.20</code>)
+with major rival ontologies, generative frameworks, teleologies, and
+macro-historical programmes.</p>
+<p>For Jiben Core-Unfolding Theory, we document its formal conditional
+interfaces and non-implication firewalls while explicitly recording
+unresolved obligations in non-engineering <code>TechCore</code>
+identification, cross-scale transport
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Φ</mi><mrow><mi mathvariant="normal">Γ</mi><mo>→</mo><mi>U</mi></mrow></msub><annotation encoding="application/x-tex">\Phi_{\Gamma\to U}</annotation></semantics></math>,
+single-universe
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>0</mn></msub><annotation encoding="application/x-tex">T_0</annotation></semantics></math>
+measure definition, public Lean build verification, and independent
+out-of-sample empirical benchmarks. Incorporating 2024–2026 debates
+surrounding Assembly Theory (Sharma et al., 2023; Hazen et al., 2024;
+Abrahão et al., 2024; Jaeger, 2024), the Free Energy Principle (Friston,
+2010; Nave, 2025), Constructor Theory (Deutsch, 2013; Deutsch &amp;
+Marletto, 2025/2026), and open-ended cultural evolution (Morgan &amp;
+Feldman, 2025; Winters &amp; Charbonneau, 2026), the comparison records
+representative sources, scope, and verification status.</p>
+<p><strong>Keywords</strong>: Jiben Core-Unfolding Theory; O–G–T
+Tri-Axis; Cross-Disciplinary Research Programmes; Structural Audit;
+Telos Evaluation Functionals; Scientific Pluralism</p>
+<hr />
+<h2 id="一引言与比较方法">一、引言与比较方法</h2>
+<p>在拉卡托斯（Lakatos,
+1978）的科学研究纲领方法论传统下，跨学科研究纲领的比较面临两项根本方法论风险：（1）<strong>自评与构念偏置</strong>——若由某一理论的提出者用本理论独有的术语构造评分表并给自己打分排位，任何权重调整都无法消除裁判兼运动员的结构性偏置；（2）<strong>跨量表误算</strong>——将架构设计覆盖度与外部实证生态成熟度放在不同内容的
+0–10 量表上直接相减或加权合并，缺乏等距可比性。</p>
+<p>本文采用逐轴文献对照。 1. 彻底摒弃主观数值打分、综合排位与面板差值；
+2. 将比较拆分为三条清晰的功能轴——<strong>O
+轴（本体与跨载体个体化）</strong>、<strong>G
+轴（显式资源代价下的生成、历史库与升级）</strong>、<strong>T
+轴（完整存续分布评价与反偷渡边界）</strong>——并单列<strong>外部实证与独立复现状态</strong>（不将实证、共同体规模与翻译成本混塞进同一格）；
+3.
+所有结构对照单元格均标明六类严格分立状态：<strong><code>支持</code>（原典显式提供）</strong>、<strong><code>窄域/外挂</code>（限于特定尺度或需外部模块）</strong>、<strong><code>尚未完成</code>（目标已声明但工作未完成）</strong>、<strong><code>不适用</code>（对所选形式工具不适用）</strong>、<strong><code>原典明确排除</code>（须附原文明文拒绝定位）</strong>、<strong><code>待核实</code>（缺少针对该格的单篇实证或逐页独立编码）</strong>，并优先围绕三项核心对照任务（过程论个体化、有费生成与固定种子、随机可行性与全寿命分布）建立可供独立编码者复核的透明记录。</p>
+<hr />
+<h2 id="二分轴文献对照o-轴g-轴t-轴与社会历史赛道">二、分轴文献对照：O
+轴、G 轴、T 轴与社会历史赛道</h2>
+<h3 id="o-轴本体与跨载体个体化">2.1 O 轴（本体与跨载体个体化）</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>对照纲领（固定代表文献）</th>
+<th>核心优势与适用域</th>
+<th>跨层统一中的结构边界</th>
+<th>与技本·核展论 O 轴的关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>非还原物理主义</strong>（Kim, 1993; List &amp; Menzies,
+2009）</td>
+<td>List &amp;
+Menzies（2009）在差异制造的因果框架下讨论宏观因果和物理实现的相容性。Smart（1959）的心脑同一论提供还原性历史对照。</td>
+<td>所引排除论证未给出跨载体技术谱系身份判准或五态失传与再激活库。</td>
+<td>技本论通过非竞争实现与其相容，但将 <code>TechCore</code>
+升格为基础本体 <code>D0</code> 仍需独立奠基论证。</td>
+</tr>
+<tr>
+<td><strong>结构实在论</strong>（Worrall, 1989; Newman, 1928; Ketland,
+2004）</td>
+<td>擅长跨理论更迭中的关系不变量与对称性保持。</td>
+<td>面临 Newman（1928）及
+Ketland（2004）的形式平凡化压力；可形式表示不等于实际历史生成。</td>
+<td>技本论提出反 Newman
+四锚作为研究协议，其形式排除力须在成对经验适配模型中逐项检验。</td>
+</tr>
+<tr>
+<td><strong>信息论工具与信息本体论</strong>（Shannon, 1948; Landauer,
+1991; Wheeler, 1992）</td>
+<td>Shannon 刻画通信的熵和信道容量，Landauer
+讨论信息处理的物理实现，Wheeler 提出信息本体论构想。</td>
+<td>裸符号信息不自动包含因果执行力与构成性物质范本（<code>EffUniqueEnc = NO</code>）。</td>
+<td>技本论在 R16 <code>CORE-NSLS-I04</code>
+严格区分先验熵与可执行有费信息；所引信息论量度可在其模型域内计算。</td>
+</tr>
+<tr>
+<td><strong>多尺度开放系统与科学多元论</strong>（Rivat, 2025）</td>
+<td>Rivat（2025）在量子场论语境中区分有效性与开放性，并论证实际有效系统的开放性。</td>
+<td>所引论证处在量子场论模型域内。</td>
+<td>跨纲领接口成本留待指定模块组合后比较。</td>
+</tr>
+</tbody>
+</table>
+<h3 id="g-轴有费生成历史库与开放式新颖性">2.2 G
+轴（有费生成、历史库与开放式新颖性）</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>对照纲领（固定代表文献）</th>
+<th>核心优势与适用域</th>
+<th>跨层统一中的结构边界</th>
+<th>与技本·核展论 G 轴的关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>过程本体论</strong>（Whitehead, 1929/1978; Dupré,
+2021）</td>
+<td>深刻刻画动态维持与因果有力过程（Dupré,
+2021），打破静态实体偏见。</td>
+<td>所引过程论述未给出跨过程复制核切分、父核构成性进入或失传后再激活的联合合同。</td>
+<td>技本论以生成类型同一（非数的同一性）加五态库补齐个体化，但
+<code>MetaGen = RootCoreGen</code> 奠基仍开放。</td>
+</tr>
+<tr>
+<td><strong>构造者理论</strong>（Deutsch, 2013; Deutsch &amp; Marletto,
+2025/2026）</td>
+<td>以可行与不可行的任务组织规律。Deutsch &amp;
+Marletto（2025/2026）在第 6–7
+节通过物理计时器说明持续与动力学怎样获得意义。</td>
+<td>可能性语法不原生记录哪项任务已实际生成进库（<code>ActualCoreify</code>）；无损耗循环构造者在损耗系统中为强理想化。</td>
+<td>任务可能性可与有费执行回执及历史谱系分列比较。</td>
+</tr>
+<tr>
+<td><strong>广义进化论与开放式文化演化</strong>（Lewontin, 1970; Morgan
+&amp; Feldman, 2025; Winters &amp; Charbonneau, 2026）</td>
+<td>Morgan &amp; Feldman（2025,
+pp. 28–42）据跨系统比较将文化变异的开放性识别为人类文化的特征，并提出嵌套子目标可能是其认知基础；Winters
+&amp; Charbonneau（2026）给出形式建模。</td>
+<td>所引演化研究未设置活跃谱系灭绝与库内独立再生成的分账。</td>
+<td>技本论以 <code>Compat/EssentialUse</code>
+组合合同与五态库记录相关状态。</td>
+</tr>
+<tr>
+<td><strong>组装理论</strong>（Sharma et al., 2023; Hazen et al., 2024;
+Abrahão et al., 2024; Jaeger, 2024）</td>
+<td>Sharma et
+al.（2023）提出以组装指数与拷贝数联合量化分子选择与历史复杂度，贴近质谱实验。</td>
+<td>需区分指标、丰度联合、选择解释与谱系识别四项主张：Hazen et
+al.（2024）根据矿物结构计算非生物杂多阴离子的指标，按晶体结构得到
+ilmajokite 的分支近似值为 21、精确计算值为 18（表
+1），据此质疑仅凭组装指数判定生命的阈值；Abrahão et al.（2024）分析其与
+LZ 型压缩指标的近似关系；Jaeger（2024,
+pp. 87–92）质疑它对演化与自然选择解释的增量。</td>
+<td>组装指标在分子与材料范围内有具体计算或测量路线；技本论关注跨任务类型的有费执行。</td>
+</tr>
+<tr>
+<td><strong>应用范畴论</strong>（Baez, 2026）</td>
+<td>Baez（2026）的双范畴开放系统（cospan）框架提供严谨的跨学科组合语法。</td>
+<td>所引 cospan
+架构提供组合语法，有费执行及历史库的合同需另行指定。</td>
+<td>非互斥竞争者，而是 <code>TCA6</code>
+理想的底层数学组合基础设施。</td>
+</tr>
+</tbody>
+</table>
+<h3 id="t-轴完整寿命分布评价与目的论边界">2.3 T
+轴（完整寿命分布评价与目的论边界）</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>对照纲领（固定代表文献）</th>
+<th>核心优势与适用域</th>
+<th>跨层统一中的结构边界</th>
+<th>与技本·核展论 T 轴的关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>自由能原理 / 主动推理</strong>（Friston, 2010; Nave,
+2025）</td>
+<td>Friston（2010）用变分框架联系知觉、行动与学习。</td>
+<td>Nave（2025，第 7 章，第 141–143
+页）用能形成耦合稳态的双摆和调速器说明，在给定状态划分及假设下，推断语言同样可描述非生命系统。她另用物质自我生产讨论生物自主性。</td>
+<td>技本论的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>n</mi></msub><mo>≢</mo><msubsup><mi>T</mi><mi>n</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">l</mi></mrow></msubsup></mrow><annotation encoding="application/x-tex">G_n \not\equiv T_n^{\mathrm{tel}}</annotation></semantics></math>
+阻断了动力学量直接冒充评价，但无法单靠记账分立回答 Nave
+关于生物代谢不稳定性的深层追问。</td>
+</tr>
+<tr>
+<td><strong>历史功能论与目的语义学</strong>（Wright, 1973; Millikan,
+1984; Pain &amp; Mann, 2025）</td>
+<td>历史选择效应可解释器官与表征功能；Pain &amp;
+Mann（2025）在预测加工语境下结合目的语义与结构相似性，提出内容多元论。</td>
+<td>向后回溯历史筛选，难以直接评价从未出现过的新技术路线在未来全期限的存续分布。</td>
+<td>历史功能解释归属不同认识论义务；技本论聚焦前瞻分布预序与跨载体谱系延续。</td>
+</tr>
+<tr>
+<td><strong>生存核理论（含随机可行性线）</strong>（Aubin, 1991）</td>
+<td>在指定约束集内刻画可行轨迹及其随机扩展。</td>
+<td>侧重给定状态空间与固定主体边界下的可行性，未原生处理旧载体死亡解占后跨载体谱系接续。</td>
+<td>固定状态空间中的随机可行性与跨载体谱系评价须分别指定比较对象。后者见技本论（<code>CORE-TEF-ALL-I01</code>）。</td>
+</tr>
+<tr>
+<td><strong>量化历史学与克利奥动力学</strong>（Turchin, 2003; Bennett et
+al., 2025）</td>
+<td>Bennett et al.（2025）在 <em>Scientific Data</em> 发布覆盖 3400
+BCE–2024 CE 的 <em>Cliopatria</em> 全球政体时空数据库。</td>
+<td>研究政体扩张、收缩与国家兴衰机制；数据库的时空编码须按材料与分辨率解释（注：数据论文支撑的是数据基础设施，具体样本外预测表现须另按专门评估论文核验）。</td>
+<td>本文将技本历史学的相位覆盖架构登记为待独立检验的比较对象。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2
+id="三带状态标注的结构对照索引表">三、带状态标注的结构对照索引表</h2>
+<p>下表仅作为<strong>可追溯文献对照索引</strong>，不构成“客观覆盖度总分”。表中使用六类严格分立的标签：<strong><code>支持</code></strong>（该列所引具体文献显式提供）、<strong><code>窄域/外挂</code></strong>（限于特定尺度或依赖外部模块）、<strong><code>尚未完成</code></strong>（纲领有此目标但经验或形式工作未完成）、<strong><code>不适用</code></strong>（对所选形式工具不适用）、<strong><code>原典明确排除</code></strong>（理论立场主动排除）、<strong><code>待核实</code></strong>（缺少针对该格的单篇实证或逐页独立编码）。</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>纲领（锚定代表文献）</th>
+<th>O 跨载体个体化</th>
+<th>G 有费执行与库</th>
+<th>T 分布评价与 G/T 分职</th>
+<th>形式证伪协议与记录</th>
+<th>独立样本外实证（需单篇出处）</th>
+<th>公开代码或数据定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>技本·核展论</strong>（H-L2 R16）</td>
+<td>方法演示（PCR），跨非工程域独立识别开放</td>
+<td>支持（模型内条件结果，H-L2 §4.2）</td>
+<td>支持（策略预序，H-L2
+§5.1；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>0</mn></msub><annotation encoding="application/x-tex">T_0</annotation></semantics></math>
+桥开放）</td>
+<td>已提出结果前检验协议（H-L2 §7.2）；独立样本外检验待完成</td>
+<td>尚未完成（<code>EMPIRICAL-OPEN</code>）</td>
+<td>尚未完成（Lean 快照 <code>pending</code>）</td>
+</tr>
+<tr>
+<td><strong>非还原物理主义</strong>（List &amp; Menzies, 2009）</td>
+<td>窄域/外挂（宏观差异制造）</td>
+<td>窄域/外挂（缺五态库）</td>
+<td>窄域/外挂（所引文献未构造统一 T 轴，非明文拒绝）</td>
+<td>待核实（哲学论证；具体经验区分设计另查）</td>
+<td>待核实（物理实验成功不直接验证该哲学立场）</td>
+<td>不适用（属哲学论证）</td>
+</tr>
+<tr>
+<td><strong>过程本体论</strong>（Whitehead, 1929; Dupré, 2021）</td>
+<td>窄域/外挂（过程维持）</td>
+<td>窄域/外挂（缺有费写回库）</td>
+<td>待核实（内在摄取与目的分界）</td>
+<td>窄域/外挂（哲学术语为主）</td>
+<td>待核实</td>
+<td>待核实</td>
+</tr>
+<tr>
+<td><strong>构造者理论</strong>（Deutsch, 2013; 2025/2026）</td>
+<td>窄域/外挂（物理任务基底）</td>
+<td>窄域/外挂（缺实际历史库）</td>
+<td>窄域/外挂（所引任务理论未构造独立 T 轴）</td>
+<td>支持（反事实不可能原则）</td>
+<td>待核实（需补具体量子/热力学单篇实验检验出处）</td>
+<td>待核实</td>
+</tr>
+<tr>
+<td><strong>广义进化论</strong>（Lewontin, 1970; Morgan &amp; Feldman,
+2025）</td>
+<td>窄域/外挂（生物强；文化边界争议）</td>
+<td>窄域/外挂（缺失传本体库）</td>
+<td>窄域/外挂（所引演化结果以适应度等量刻画各自对象）</td>
+<td>待核实（具体结果前协议及公开记录另查）</td>
+<td>待核实（须按具体分支补单篇盲测评估研究）</td>
+<td>待核实（待列与本行判断对应的公开材料）</td>
+</tr>
+<tr>
+<td><strong>组装理论</strong>（Sharma et al., 2023; Hazen et al.,
+2024）</td>
+<td>窄域/外挂（分子图论空间）</td>
+<td>窄域/外挂（组装路径痕迹）</td>
+<td>窄域/外挂（所引文献未设独立 T 轴）</td>
+<td>待核实（已发表争论涉及指标；结果前协议另查）</td>
+<td>待核实（需补具体样本外独立评估定位；Hazen 2024
+质疑单独指标阈值）</td>
+<td>窄域/外挂（Sharma 等给出数据和代码可得说明；复跑待查）</td>
+</tr>
+<tr>
+<td><strong>自由能原理</strong>（Friston, 2010; Nave, 2025）</td>
+<td>窄域/外挂（马尔可夫毯）</td>
+<td>窄域/外挂（变分稳态）</td>
+<td>窄域/外挂（G/T 边界受 Nave 质疑）</td>
+<td>窄域/外挂（平凡化争议）</td>
+<td>待核实（需补具体单篇神经/行为样本外对比研究）</td>
+<td>待核实（待定位对应工具版本及材料）</td>
+</tr>
+<tr>
+<td><strong>生存核理论</strong>（Aubin, 1991/2009）</td>
+<td>窄域/外挂（所引模型在指定状态空间中刻画可行性；跨载体个体化须另给判据）</td>
+<td>窄域/外挂（控制约束动力）</td>
+<td>窄域/外挂（给定约束集内的可行性；完整寿命分布比较另行指定）</td>
+<td>不适用（微分包含数学定理，经验证伪协议另行指定）</td>
+<td>待核实（需补具体生态/控制单篇实证评估出处）</td>
+<td>待核实（待定位与所引模型匹配的求解器版本）</td>
+</tr>
+<tr>
+<td><strong>克利奥动力学</strong>（Turchin, 2003; Bennett et al.,
+2025）</td>
+<td>窄域/外挂（政体时空单元）</td>
+<td>窄域/外挂（结构人口周期）</td>
+<td>窄域/外挂（政治不稳定指标）</td>
+<td>待核实（结构人口模型与其结果前检验记录分列）</td>
+<td>待核实（<em>Cliopatria</em> 为数据底座，样本外评估另查专文）</td>
+<td>支持（Bennett 等提供 <em>Cliopatria</em> 数据；复跑待查）</td>
+</tr>
+<tr>
+<td><strong>应用范畴论</strong>（Baez, 2026）</td>
+<td>窄域/外挂（提供开放系统对象与态射组合，未给出物理实现个体化判据）</td>
+<td>窄域/外挂（开放系统语法）</td>
+<td>窄域/外挂（所引开放系统语法未设独立 T 轴）</td>
+<td>不适用（范畴数学定理，不提供经验证伪协议）</td>
+<td>不适用（对本文选定的形式工具不适用）</td>
+<td>待核实（待定位与所引构造对应的实现）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2
+id="四讨论对照边界r16-证据口径与下一步独立复核">四、讨论：对照边界、R16
+证据口径与下一步独立复核</h2>
+<ol type="1">
+<li><strong>慎用“对手补洞即趋同于
+O–G–T”</strong>：把对手的潜在改进改写成本文的 O–G–T
+槽位，最多说明这套编码可用于跨理论比较，<strong>绝不能据此推出 O–G–T
+架构的客观必要性或 <code>D0</code> 的经验胜出</strong>。</li>
+<li><strong>明确 R16/v6.20
+的三层证据分母</strong>：<code>TCA6 v6.20</code> 内部登记 1,180
+条条件结果（135 整条 Lean + 9 修正 Lean + 1,036
+数学证明），<code>CORE-v6 R16</code> 的 43 个薄接口跨接口去重关联其中
+222 条；在公开 Lean 4 构建快照（含固定
+commit、<code>lean-toolchain</code> 与无 <code>sorry</code>
+核查）上线之前，本文绝不将内部账面计数作为已完成的外部复现证据。</li>
+<li><strong>优先启动三项可独立重编码的对照任务</strong>：建议外部研究者先围绕（1）过程论与技本论的跨载体个体化、（2）固定有限种子下的有费执行与容量包络分离、（3）随机可行性理论与完整寿命分布
+FSD 评价，进行盲化独立重编码并记录分歧理由，再扩展至全谱系纲领。</li>
+</ol>
+<hr />
+<h2 id="参考文献references">参考文献（References）</h2>
+<ol type="1">
+<li>Abrahão, F. S., Hernández-Orozco, S., Kiani, N. A., Tegnér, J.,
+&amp; Zenil, H. (2024). Assembly Theory is an approximation to
+algorithmic complexity based on LZ compression that does not explain
+selection or evolution. <em>PLOS Complex Systems</em>, 1(1), e0000014.
+https://doi.org/10.1371/journal.pcsy.0000014</li>
+<li>Aubin, J.-P. (1991/2009). <em>Viability Theory</em> (Modern
+Birkhäuser Classics, 2009 reprint of 1991 ed.). Boston: Birkhäuser.
+https://doi.org/10.1007/978-0-8176-4910-4</li>
+<li>Baez, J. C. (2026). Double categories of open systems: the cospan
+approach. <em>Applied Categorical Structures</em>, 34, Article 46.
+https://doi.org/10.1007/s10485-026-09885-9</li>
+<li>Bennett, J. S., Mutch, E., Tollefson, A., Chalstrey, E., Benam, M.,
+Cioni, E., Reddish, J., Zsambok, J., Levine, J., Cook, C. J., François,
+P., Hoyer, D., &amp; Turchin, P. (2025). Cliopatria – A geospatial
+database of world-wide political entities from 3400BCE to 2024CE.
+<em>Scientific Data</em>, 12, Article 247.
+https://doi.org/10.1038/s41597-025-04516-9</li>
+<li>Deutsch, D. (2013). Constructor theory. <em>Synthese</em>, 190(18),
+4331–4359. https://doi.org/10.1007/s11229-013-0279-z</li>
+<li>Deutsch, D., &amp; Marletto, C. (2025/2026). Constructor Theory of
+Time. <em>arXiv preprint</em>, arXiv:2505.08692v3 [quant-ph] (2026-06-05
+revision). https://arxiv.org/abs/2505.08692v3</li>
+<li>Dupré, J. (2021). Causally powerful processes. <em>Synthese</em>,
+199, 10667–10683. https://doi.org/10.1007/s11229-021-03263-9</li>
+<li>Friston, K. (2010). The free-energy principle: A unified brain
+theory? <em>Nature Reviews Neuroscience</em>, 11(2), 127–138.
+https://doi.org/10.1038/nrn2787</li>
+<li>Hazen, R. M., Burns, P. C., Cleaves, H. J., II, Downs, R. T.,
+Krivovichev, S. V., &amp; Wong, M. L. (2024). Molecular assembly indices
+of mineral heteropolyanions: Some abiotic molecules are as complex as
+large biomolecules. <em>Journal of the Royal Society Interface</em>,
+21(211), 20230632. https://doi.org/10.1098/rsif.2023.0632</li>
+<li>Jaeger, J. (2024). Assembly Theory: What It Does and What It Does
+Not Do. <em>Journal of Molecular Evolution</em>, 92(2), 87–92.
+https://doi.org/10.1007/s00239-024-10163-2</li>
+<li>Ketland, J. (2004). Empirical adequacy and Ramsification. <em>The
+British Journal for the Philosophy of Science</em>, 55(2), 287–300.
+https://doi.org/10.1093/bjps/55.2.287</li>
+<li>Kim, J. (1993). <em>Supervenience and Mind: Selected Philosophical
+Essays</em>. Cambridge: Cambridge University Press.
+https://doi.org/10.1017/CBO9780511625220</li>
+<li>Lakatos, I. (1978). <em>The Methodology of Scientific Research
+Programmes</em> (J. Worrall &amp; G. Currie, Eds., <em>Philosophical
+Papers</em>, Vol. 1). Cambridge: Cambridge University Press.
+https://doi.org/10.1017/CBO9780511621123</li>
+<li>Landauer, R. (1991). Information is physical. <em>Physics
+Today</em>, 44(5), 23–29. https://doi.org/10.1063/1.881299</li>
+<li>Lewontin, R. C. (1970). The units of selection. <em>Annual Review of
+Ecology and Systematics</em>, 1, 1–18.
+https://doi.org/10.1146/annurev.es.01.110170.000245</li>
+<li>List, C., &amp; Menzies, P. (2009). Nonreductive physicalism and the
+limits of the exclusion principle. <em>The Journal of Philosophy</em>,
+106(9), 475–502. https://doi.org/10.5840/jphil2009106936</li>
+<li>Millikan, R. G. (1984). <em>Language, Thought, and Other Biological
+Categories: New Foundations for Realism</em>. Cambridge, MA: MIT Press.
+https://doi.org/10.7551/mitpress/4124.001.0001</li>
+<li>Morgan, T. J. H., &amp; Feldman, M. W. (2025; online 2024). Human
+culture is uniquely open-ended rather than uniquely cumulative.
+<em>Nature Human Behaviour</em>, 9(1), 28–42.
+https://doi.org/10.1038/s41562-024-02035-y</li>
+<li>Nave, K. (2025). <em>A Drive to Survive: The Free Energy Principle
+and the Meaning of Life</em>. Cambridge, MA: MIT Press. ISBN
+978-0262551328. https://doi.org/10.7551/mitpress/15519.001.0001</li>
+<li>Newman, M. H. A. (1928). Mr. Russell’s “Causal Theory of
+Perception”. <em>Mind</em>, 37(146), 137–148.
+https://doi.org/10.1093/mind/XXXVII.146.137</li>
+<li>Pain, R., &amp; Mann, S. F. (2025; online 2024). Teleosemantics,
+structural resemblance and predictive processing. <em>Erkenntnis</em>,
+90(6), 2523–2547. https://doi.org/10.1007/s10670-024-00819-2</li>
+<li>Rivat, S. (2025; online 2024). Open systems across scales.
+<em>Synthese</em>, 205(1), Article 11.
+https://doi.org/10.1007/s11229-024-04817-3</li>
+<li>Shannon, C. E. (1948). A mathematical theory of communication.
+<em>Bell System Technical Journal</em>, 27(3–4), 379–423, 623–656.
+https://doi.org/10.1002/j.1538-7305.1948.tb01338.x;
+https://doi.org/10.1002/j.1538-7305.1948.tb00917.x</li>
+<li>Sharma, A., Czégel, D., Lachmann, M., Kempes, C. P., Walker, S. I.,
+&amp; Cronin, L. (2023). Assembly theory explains and quantifies
+selection and evolution. <em>Nature</em>, 622, 321–328.
+https://doi.org/10.1038/s41586-023-06600-9</li>
+<li>Smart, J. J. C. (1959). Sensations and brain processes. <em>The
+Philosophical Review</em>, 68(2), 141–156.
+https://doi.org/10.2307/2182164</li>
+<li>Turchin, P. (2003). <em>Historical Dynamics: Why States Rise and
+Fall</em>. Princeton, NJ: Princeton University Press.</li>
+<li>Wheeler, J. A. (1992). Recent thinking about the nature of the
+physical world: It from bit. <em>Annals of the New York Academy of
+Sciences</em>, 655(1), 349–364.
+https://doi.org/10.1111/j.1749-6632.1992.tb17083.x</li>
+<li>Whitehead, A. N. (1929/1978). <em>Process and Reality: An Essay in
+Cosmology</em> (D. R. Griffin &amp; D. W. Sherburne, Eds., corrected
+ed.). New York: Free Press.</li>
+<li>Winters, J., &amp; Charbonneau, M. (2026). Modelling the emergence
+of open-ended cultural evolution. <em>Philosophical Transactions of the
+Royal Society B</em>, 381(1948), 20250255.
+https://doi.org/10.1098/rstb.2025.0255</li>
+<li>Worrall, J. (1989). Structural realism: The best of both worlds?
+<em>Dialectica</em>, 43(1–2), 99–124.
+https://doi.org/10.1111/j.1746-8361.1989.tb00933.x</li>
+<li>Wright, L. (1973). Functions. <em>The Philosophical Review</em>,
+82(2), 139–168. https://doi.org/10.2307/2183766</li>
+</ol>
+<p><strong>研究对象配套主论文与内部基线（单列溯源）</strong>： -
+黄漫（2026）.《技本·核展论：基础理论、形式核心与跨学科接口（H-L2
+基础预印本）》及附属《公共导览卡（H-L1）》。<a
+href="https://doi.org/10.5281/zenodo.25061170">正式预印本版本
+DOI</a>；公开 Lean 4 构建快照：<code>pending</code>。 -
+黄漫（2026-12-07）.《技本·核展论 CORE-v6 R16》与《科技核代数正典 TCA6
+v6.20》. 内部活动基线，<code>NOT-FROZEN / EMPIRICAL-OPEN</code>。</p>
+<hr />
+<h2 id="附录-a参考文献核验状态声明诚实登记">附录
+A：参考文献核验状态声明（诚实登记）</h2>
+<p>本稿列出 31
+篇外部文献。发行前核对了条目身份与书目信息，并复查支撑主要比较的原典段落。结构对照限于各行所引作品。表中未定位单篇评估、代码材料或独立编码的项目按各自状态标注。跨纲领的逐页独立重编码仍开放。</p>
+</article>
+  </main>
+</div>
+<script>
+const root = document.documentElement, tbtn = document.getElementById('theme-btn');
+tbtn.onclick = () => { const n = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'; root.setAttribute('data-theme', n); tbtn.textContent = n === 'dark' ? '☀️ 切换浅色' : '🌙 切换深色'; };
+const bar = document.getElementById('progress');
+window.addEventListener('scroll', () => { const h = document.documentElement.scrollHeight - window.innerHeight; bar.style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%'; }, { passive: true });
+document.querySelectorAll('[data-filter]').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('[data-filter]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const kw = btn.dataset.filter;
+    document.querySelectorAll('tbody td').forEach(td => {
+      td.classList.toggle('hl-cell', Boolean(kw) && td.textContent.includes(kw));
+    });
+  };
+});
+</script>
+</body></html>
