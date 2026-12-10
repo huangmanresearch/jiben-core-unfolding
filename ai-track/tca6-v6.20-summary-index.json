@@ -1,0 +1,1172 @@
+{
+  "schema_version": "1.1",
+  "baseline": {
+    "core": "CORE-v6 R16",
+    "tca": "TCA6 v6.20",
+    "baseline_effective_date": "2026-12-07",
+    "manuscript_date": "2026-12-10"
+  },
+  "public_lean_snapshot": null,
+  "public_lean_status": "pending",
+  "tca6_canonical_counts": {
+    "T_proved_theorems": 1180,
+    "T_lean_full_verified": 135,
+    "T_lean_revised_verified": 9,
+    "T_mathematical_proofs": 1036,
+    "O_open_obligations": 26,
+    "R_merged_items": 24,
+    "E_boundary_records": 19
+  },
+  "core_r16_thin_interface_count": 43,
+  "core_r16_sum_of_interface_theorem_counts": 506,
+  "core_r16_deduplicated_theorem_count": 222,
+  "interfaces": [
+    {
+      "id": "CORE-NSLS-I01",
+      "family": "NSLS",
+      "title": "存续评价与结果律",
+      "summary": "冻结同主体、原点、吸收终止、时钟与失败分母后，分别读取全期限生存曲线、均寿、RMST和永久质量。正永久可以同时损伤早期生还；FSD交叉要返回不可比，不由单一均值代理取得全期限优势。",
+      "theorem_count": 4,
+      "theorem_ids": [
+        "TCA6.20-T-0087",
+        "TCA6.20-T-0089",
+        "TCA6.20-T-0967",
+        "TCA6.20-T-0977"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0009"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I02",
+      "family": "NSLS",
+      "title": "内生学习、普通反馈与实际选择部署",
+      "summary": "将观察、试验、报告、信念更新、保持、安装、维修、等待、误码和事故放回同一有费执行核。同权限普通反馈能同路径实现时，独占的学习标签优势撤回。对全开环工艺或完整连续等待菜单的差额保留其窄量词。",
+      "theorem_count": 16,
+      "theorem_ids": [
+        "TCA6.20-T-0963",
+        "TCA6.20-T-0964",
+        "TCA6.20-T-0966",
+        "TCA6.20-T-0970",
+        "TCA6.20-T-0972",
+        "TCA6.20-T-0973",
+        "TCA6.20-T-0982",
+        "TCA6.20-T-0983",
+        "TCA6.20-T-0984",
+        "TCA6.20-T-0985",
+        "TCA6.20-T-0987",
+        "TCA6.20-T-0988",
+        "TCA6.20-T-0989",
+        "TCA6.20-T-0990",
+        "TCA6.20-T-0991",
+        "TCA6.20-T-0994"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0002"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I03",
+      "family": "NSLS",
+      "title": "复制、制造、竞争采用与继承",
+      "summary": "区分核可复制性、真实制造、载体招募、采用竞争与主体存续。生成速度、传播频率或票优势不能省去材料、安装、接口和再制造失败。联合再生核与临界资源门是具体条件增量候选。",
+      "theorem_count": 6,
+      "theorem_ids": [
+        "TCA6.20-T-0965",
+        "TCA6.20-T-0968",
+        "TCA6.20-T-0969",
+        "TCA6.20-T-0974",
+        "TCA6.20-T-0975",
+        "TCA6.20-T-0976"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I04",
+      "family": "NSLS",
+      "title": "物质计算、保护库存、寿命与可调用资源",
+      "summary": "平均产出、总能源和名义库存都要经逐前缀支付、运输、释放与真实调用钟取得保护资格。连续单位需求、共同确定寿命、无额外释放延迟等前件下才有K=min(B,U)逐路径归约；有限货架、断供和割集会限制可行域。",
+      "theorem_count": 9,
+      "theorem_ids": [
+        "TCA6.20-T-0869",
+        "TCA6.20-T-0971",
+        "TCA6.20-T-0980",
+        "TCA6.20-T-0986",
+        "TCA6.20-T-0995",
+        "TCA6.20-T-1003",
+        "TCA6.20-T-1010",
+        "TCA6.20-T-1012",
+        "TCA6.20-T-1017"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0010"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I05",
+      "family": "NSLS",
+      "title": "资格、程序—物理接口、诊断与共同失败",
+      "summary": "同单项资格、同边际、同日志或模块分别通过不能认证整机联合能力。有限黑箱检验、线性前件、端口耦合、执行动作、批次与幸存选择分别记账；资格报告不能替代材料交付与实际调用。",
+      "theorem_count": 6,
+      "theorem_ids": [
+        "TCA6.20-T-0978",
+        "TCA6.20-T-0979",
+        "TCA6.20-T-0992",
+        "TCA6.20-T-0993",
+        "TCA6.20-T-1011",
+        "TCA6.20-T-1013"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I06",
+      "family": "NSLS",
+      "title": "相关源、路径风险与保护尺度",
+      "summary": "区分固定一个无穷尺度平稳源、固定硬截断源与每H可取最坏源的全类minimax。真低阶独立、全时滞真实协方差及完整区间缺额属于不同责任；有限矩估计不自动取得这些合同。精确阶仍是候选条件结果。",
+      "theorem_count": 5,
+      "theorem_ids": [
+        "TCA6.20-T-0996",
+        "TCA6.20-T-0998",
+        "TCA6.20-T-0999",
+        "TCA6.20-T-1000",
+        "TCA6.20-T-1001"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I07",
+      "family": "NSLS",
+      "title": "取证权限、记录成本与统计资格",
+      "summary": "保护存在与能够识别保护来源是两类问题。自然序、未知排列、已知尺度、原始比特、真实边界标签和获赠新鲜入口必须分别冻结。原始取证率和两个运输反例不能补上未知排列Ω(L²)—O(L³)开放缺口。",
+      "theorem_count": 8,
+      "theorem_ids": [
+        "TCA6.20-T-0981",
+        "TCA6.20-T-0997",
+        "TCA6.20-T-1002",
+        "TCA6.20-T-1004",
+        "TCA6.20-T-1005",
+        "TCA6.20-T-1006",
+        "TCA6.20-T-1007",
+        "TCA6.20-T-1008"
+      ],
+      "open_obligations": [
+        "TCA6.20-O-0023"
+      ],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I08",
+      "family": "NSLS",
+      "title": "干预、重启、PAC与概率定理的适用域",
+      "summary": "同被动观测律不识别重启干预；PAC良样本事件下的未来安全需要同主体取得事件和条件未来合同。Markov三期例只在已读版本与状态依赖联合核解释下承担纠错责任，原始ballot理论、出版社最终版和首次性不由数值复算裁定。",
+      "theorem_count": 4,
+      "theorem_ids": [
+        "TCA6.20-T-1009",
+        "TCA6.20-T-1014",
+        "TCA6.20-T-1015",
+        "TCA6.20-T-1016"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I09",
+      "family": "NSLS",
+      "title": "公开实物资料、再分析与现实识别",
+      "summary": "公开膜处理数据归原实验作者；阈值再分析和再生读数不能取得本目标装置的可复役、可调用库存、入口生还或完整失败分母。现实p、样本律、执行核和材料来源保持开放。",
+      "theorem_count": 0,
+      "theorem_ids": [],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0003"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-NSLS-I10",
+      "family": "NSLS",
+      "title": "本体与终极目的边界、外部原创及研究资产",
+      "summary": "O₀、G₀、G₀方向子命题与T₀的身份不由本线条件模型证明。已有标准理论可有体系内组织价值；独立推导、数学正确、外部原创与重要性分别判断。322来源、200轮和复核PASS是覆盖/复算资产。",
+      "theorem_count": 0,
+      "theorem_ids": [],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0004",
+        "TCA6.20-E-0005"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T18-I01",
+      "family": "T18",
+      "title": "给定规则、可用种子与可持续能力分开",
+      "summary": "在声明共同加工、维护与有限初态合同的条件系统中，存在可运行种子的容量包络不能直接赋给当前种子。固定种子的可持续能力须由同一资源边界内的可达性证明或失败界承担。某些已核加工结构有0/J二分，一般结构也可有严格中间档位，故不把二分上推为普遍生成公理。",
+      "theorem_count": 7,
+      "theorem_ids": [
+        "TCA6.20-T-1018",
+        "TCA6.20-T-1019",
+        "TCA6.20-T-1020",
+        "TCA6.20-T-1021",
+        "TCA6.20-T-1022",
+        "TCA6.20-T-1023",
+        "TCA6.20-T-1024"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T18-I02",
+      "family": "T18",
+      "title": "结构和执行态投影须负担闭合责任",
+      "summary": "均衡加工曲线相同可以对应不同固定种子能力；同组件库存的不同合法结合微态可以有不同即时输出。用库存或均衡曲线替代完整执行状态时，需要声明初态制备、投影闭合与误差时域。瞬时代数平衡不能替代已识别的有限速率过程。",
+      "theorem_count": 3,
+      "theorem_ids": [
+        "TCA6.20-T-1025",
+        "TCA6.20-T-1026",
+        "TCA6.20-T-1027"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T18-I03",
+      "family": "T18",
+      "title": "执行阶段计费及能力时域分开",
+      "summary": "在统一初始工作预算、相同加工规律及成组补充控制合同内，功能库存与指数释放待交付工作的分配能改变最优持续输出能力。这个分离保留已证参数限制与固定执行率的预算开区间。固定有限时域的全控制一致近似不能自行认证长期能力；优化极限不交换的特定反例不否定所有近似。",
+      "theorem_count": 4,
+      "theorem_ids": [
+        "TCA6.20-T-1028",
+        "TCA6.20-T-1029",
+        "TCA6.20-T-1030",
+        "TCA6.20-T-1031"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T18-I04",
+      "family": "T18",
+      "title": "观察、调用和比较者决定能力损失命题",
+      "summary": "在静态接收者组、特定动作前后信息次序和同组知情比较者的网络合同中，分辨率缺额、冲突支撑和稳定条件可给定量损失。该合同不是一般科技生成必需接口；任意历史策略、静态设计和任务收益的量词不得被删改。上下界、长时绝对收敛、指定图临界指数与改模型支撑质量分属各自域。",
+      "theorem_count": 8,
+      "theorem_ids": [
+        "TCA6.20-T-1032",
+        "TCA6.20-T-1033",
+        "TCA6.20-T-1034",
+        "TCA6.20-T-1035",
+        "TCA6.20-T-1036",
+        "TCA6.20-T-1037",
+        "TCA6.20-T-1038",
+        "TCA6.20-T-1039"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T18-I05",
+      "family": "T18",
+      "title": "存在能力、实际发生、评价与学术地位分账",
+      "summary": "条件最优能力、实现可靠性、实际运行记录与生成事实分别取证。固定实现审计不能认证“存在某个可实现规则”；SQL冻结配置的合法恢复零差额不能认证全产品安全。标准归约、被覆盖算法和失败历史作为工具或排除证据保留，不通过候选写入取得原创性。",
+      "theorem_count": 3,
+      "theorem_ids": [
+        "TCA6.20-T-1040",
+        "TCA6.20-T-1041",
+        "TCA6.20-T-1042"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0006",
+        "TCA6.20-E-0007",
+        "TCA6.20-E-0009"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-01",
+      "family": "T03",
+      "title": "生成资格不等于配方或支持闭包",
+      "summary": "科技核配方的保存与某物理窗口内实际可调用生成能力分别登记。非消耗支持闭包只在其对象内判断恢复；消耗材料、工具资格、余额和时限须逐项实际取得。OR投影可改变恢复域和风险阶。",
+      "theorem_count": 4,
+      "theorem_ids": [
+        "TCA6.20-T-1043",
+        "TCA6.20-T-1052",
+        "TCA6.20-T-1054",
+        "TCA6.20-T-1066"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-02",
+      "family": "T03",
+      "title": "持续供给仍受窗口账本与损失约束",
+      "summary": "固定有限窗口供给、有限缓冲、正不可退费及覆盖冲击/逐副本正损失条件下，任意控制仍灭绝。该局部条件工具不否定宇宙终极目的；无界副本也不自动取得增长收入。",
+      "theorem_count": 3,
+      "theorem_ids": [
+        "TCA6.20-T-0430",
+        "TCA6.20-T-1055",
+        "TCA6.20-T-1056"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0012"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-03",
+      "family": "T03",
+      "title": "互补运行资本的条件存续域",
+      "summary": "正存续可行域只读取下方精确绑定的TCA17—19，完整阈值及其证明由TCA持有；必须全部δ_i>0、初态全类正、控制非预知。min收入是给定宏观转换律，不由总部件库存推出，也不认证资源永续或已学会该控制。",
+      "theorem_count": 4,
+      "theorem_ids": [
+        "TCA6.20-T-1057",
+        "TCA6.20-T-1058",
+        "TCA6.20-T-1059",
+        "TCA6.20-T-1060"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-04",
+      "family": "T03",
+      "title": "实际完成与独立后继生成",
+      "summary": "付款、项目进度和实际生成完成是不同状态。R008独立单元门槛按完整完成与死亡竞争给出，平均间隔倒数不能代替过程；跨来源共享后必须重新构造后继过程。",
+      "theorem_count": 3,
+      "theorem_ids": [
+        "TCA6.20-T-1065",
+        "TCA6.20-T-1066",
+        "TCA6.20-T-1067"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-05",
+      "family": "T03",
+      "title": "调用共享与付费制造的比较边界",
+      "summary": "在同资格、同公开过去、真实账本、同质量/余寿、节流和充足原料条件下，本地制造支配搬移时全部期限最优重建值相同；域外快搬移例只证明有限期限优势，不给一般共享收益或宇宙改进。",
+      "theorem_count": 2,
+      "theorem_ids": [
+        "TCA6.20-T-1063",
+        "TCA6.20-T-1064"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-06",
+      "family": "T03",
+      "title": "资格信息必须取得并支付",
+      "summary": "有限收费满支持噪声核验留下所有非预知策略的统一oracle差距；oracle立即调用须初始余额足够支付调用费用。双态零错误有限时启动为零，限冻结静态二态合同。模型全知与系统内部取得并校验信息不能混同。",
+      "theorem_count": 3,
+      "theorem_ids": [
+        "TCA6.20-T-1068",
+        "TCA6.20-T-1069",
+        "TCA6.20-T-1070"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-07",
+      "family": "T03",
+      "title": "归约时保留动作域及失败历史",
+      "summary": "已知复制律且有同等独立随机化时，可归约人口路径律，但必须保留TCA21精确加权动作域及失败/丢弃过去，不能把成功率改为1仍沿用旧动作域。包面值与费用共同换单位不提供独立成本机制；固定供给单独涨价是另一比较。",
+      "theorem_count": 2,
+      "theorem_ids": [
+        "TCA6.20-T-1061",
+        "TCA6.20-T-1062"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-T03-IF-08",
+      "family": "T03",
+      "title": "联合、原创、发表及宇宙评价分别验收",
+      "summary": "并列条件结果没有形成统一过程。数学核查、标准覆盖、未核优先权、分区证据、投稿准备和T0桥分别记账。局部生存/重建概率不直接改写为宇宙T0，也不提升候选为新根公理。",
+      "theorem_count": 1,
+      "theorem_ids": [
+        "TCA6.20-T-1053"
+      ],
+      "open_obligations": [
+        "TCA6.20-O-0024"
+      ],
+      "merged_items": [
+        "TCA6.20-R-0011"
+      ],
+      "boundary_records": [
+        "TCA6.20-E-0010",
+        "TCA6.20-E-0011",
+        "TCA6.20-E-0012"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-DRC-I1-MECHANISM-UPDATE",
+      "family": "DRC",
+      "title": "CORE-DRC-I1-MECHANISM-UPDATE",
+      "summary": "结果前的有限有价信息只有在实际写入且后继GEN/COPY/纠偏机制真实读取、并改变后继分布时，才构成下一轮机制更新接口。",
+      "theorem_count": 44,
+      "theorem_ids": [
+        "TCA6.20-T-1072",
+        "TCA6.20-T-1073",
+        "TCA6.20-T-1074",
+        "TCA6.20-T-1076",
+        "TCA6.20-T-1079",
+        "TCA6.20-T-1080",
+        "TCA6.20-T-1081",
+        "TCA6.20-T-1082",
+        "TCA6.20-T-1083",
+        "TCA6.20-T-1084",
+        "TCA6.20-T-1085",
+        "TCA6.20-T-1086",
+        "TCA6.20-T-1087",
+        "TCA6.20-T-1088",
+        "TCA6.20-T-1089",
+        "TCA6.20-T-1091",
+        "TCA6.20-T-1092",
+        "TCA6.20-T-1093",
+        "TCA6.20-T-1094",
+        "TCA6.20-T-1095",
+        "TCA6.20-T-1096",
+        "TCA6.20-T-1097",
+        "TCA6.20-T-1098",
+        "TCA6.20-T-1099",
+        "TCA6.20-T-1100",
+        "TCA6.20-T-1103",
+        "TCA6.20-T-1104",
+        "TCA6.20-T-1105",
+        "TCA6.20-T-1106",
+        "TCA6.20-T-1107",
+        "TCA6.20-T-1110",
+        "TCA6.20-T-1111",
+        "TCA6.20-T-1112",
+        "TCA6.20-T-1114",
+        "TCA6.20-T-1115",
+        "TCA6.20-T-1121",
+        "TCA6.20-T-1122",
+        "TCA6.20-T-1123",
+        "TCA6.20-T-1127",
+        "TCA6.20-T-1132",
+        "TCA6.20-T-1133",
+        "TCA6.20-T-1134",
+        "TCA6.20-T-1135",
+        "TCA6.20-T-1136"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-DRC-I2-ACTUAL-USE",
+      "family": "DRC",
+      "title": "CORE-DRC-I2-ACTUAL-USE",
+      "summary": "报告、配方、代码或许可的存在不等于调用能力；须登记实际持有、资格、调用、部署与消费事件。",
+      "theorem_count": 59,
+      "theorem_ids": [
+        "TCA6.20-T-1071",
+        "TCA6.20-T-1072",
+        "TCA6.20-T-1073",
+        "TCA6.20-T-1074",
+        "TCA6.20-T-1075",
+        "TCA6.20-T-1076",
+        "TCA6.20-T-1077",
+        "TCA6.20-T-1078",
+        "TCA6.20-T-1079",
+        "TCA6.20-T-1080",
+        "TCA6.20-T-1081",
+        "TCA6.20-T-1082",
+        "TCA6.20-T-1083",
+        "TCA6.20-T-1084",
+        "TCA6.20-T-1085",
+        "TCA6.20-T-1086",
+        "TCA6.20-T-1087",
+        "TCA6.20-T-1088",
+        "TCA6.20-T-1089",
+        "TCA6.20-T-1090",
+        "TCA6.20-T-1091",
+        "TCA6.20-T-1092",
+        "TCA6.20-T-1093",
+        "TCA6.20-T-1094",
+        "TCA6.20-T-1095",
+        "TCA6.20-T-1096",
+        "TCA6.20-T-1097",
+        "TCA6.20-T-1098",
+        "TCA6.20-T-1099",
+        "TCA6.20-T-1100",
+        "TCA6.20-T-1101",
+        "TCA6.20-T-1102",
+        "TCA6.20-T-1103",
+        "TCA6.20-T-1104",
+        "TCA6.20-T-1105",
+        "TCA6.20-T-1107",
+        "TCA6.20-T-1108",
+        "TCA6.20-T-1109",
+        "TCA6.20-T-1110",
+        "TCA6.20-T-1111",
+        "TCA6.20-T-1112",
+        "TCA6.20-T-1113",
+        "TCA6.20-T-1114",
+        "TCA6.20-T-1115",
+        "TCA6.20-T-1116",
+        "TCA6.20-T-1118",
+        "TCA6.20-T-1121",
+        "TCA6.20-T-1122",
+        "TCA6.20-T-1123",
+        "TCA6.20-T-1124",
+        "TCA6.20-T-1125",
+        "TCA6.20-T-1126",
+        "TCA6.20-T-1127",
+        "TCA6.20-T-1132",
+        "TCA6.20-T-1133",
+        "TCA6.20-T-1134",
+        "TCA6.20-T-1135",
+        "TCA6.20-T-1136",
+        "TCA6.20-T-1137"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0013",
+        "TCA6.20-R-0014"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-DRC-I3-SAME-ACCOUNT",
+      "family": "DRC",
+      "title": "CORE-DRC-I3-SAME-ACCOUNT",
+      "summary": "能力形成、供能、保持、服务、年龄、余额、在途工作与调用成本按同主体和逐前缀真实流核算；新端口不新造资源。",
+      "theorem_count": 38,
+      "theorem_ids": [
+        "TCA6.20-T-1071",
+        "TCA6.20-T-1073",
+        "TCA6.20-T-1074",
+        "TCA6.20-T-1076",
+        "TCA6.20-T-1077",
+        "TCA6.20-T-1078",
+        "TCA6.20-T-1079",
+        "TCA6.20-T-1081",
+        "TCA6.20-T-1082",
+        "TCA6.20-T-1083",
+        "TCA6.20-T-1084",
+        "TCA6.20-T-1085",
+        "TCA6.20-T-1087",
+        "TCA6.20-T-1092",
+        "TCA6.20-T-1098",
+        "TCA6.20-T-1099",
+        "TCA6.20-T-1100",
+        "TCA6.20-T-1101",
+        "TCA6.20-T-1102",
+        "TCA6.20-T-1103",
+        "TCA6.20-T-1104",
+        "TCA6.20-T-1105",
+        "TCA6.20-T-1106",
+        "TCA6.20-T-1107",
+        "TCA6.20-T-1108",
+        "TCA6.20-T-1109",
+        "TCA6.20-T-1110",
+        "TCA6.20-T-1111",
+        "TCA6.20-T-1112",
+        "TCA6.20-T-1117",
+        "TCA6.20-T-1118",
+        "TCA6.20-T-1119",
+        "TCA6.20-T-1131",
+        "TCA6.20-T-1132",
+        "TCA6.20-T-1134",
+        "TCA6.20-T-1135",
+        "TCA6.20-T-1136",
+        "TCA6.20-T-1137"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0014"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-DRC-I4-SAME-U-SURVIVAL",
+      "family": "DRC",
+      "title": "CORE-DRC-I4-SAME-U-SURVIVAL",
+      "summary": "宏观后果只在固定共同原点和同一U下比较完整存续曲线及其合法部分序；永久值和有限期积分各自报告，不替代完整分布序。",
+      "theorem_count": 61,
+      "theorem_ids": [
+        "TCA6.20-T-1071",
+        "TCA6.20-T-1072",
+        "TCA6.20-T-1073",
+        "TCA6.20-T-1074",
+        "TCA6.20-T-1075",
+        "TCA6.20-T-1076",
+        "TCA6.20-T-1077",
+        "TCA6.20-T-1079",
+        "TCA6.20-T-1080",
+        "TCA6.20-T-1081",
+        "TCA6.20-T-1082",
+        "TCA6.20-T-1084",
+        "TCA6.20-T-1085",
+        "TCA6.20-T-1086",
+        "TCA6.20-T-1087",
+        "TCA6.20-T-1088",
+        "TCA6.20-T-1089",
+        "TCA6.20-T-1090",
+        "TCA6.20-T-1092",
+        "TCA6.20-T-1093",
+        "TCA6.20-T-1094",
+        "TCA6.20-T-1096",
+        "TCA6.20-T-1097",
+        "TCA6.20-T-1098",
+        "TCA6.20-T-1099",
+        "TCA6.20-T-1100",
+        "TCA6.20-T-1101",
+        "TCA6.20-T-1102",
+        "TCA6.20-T-1103",
+        "TCA6.20-T-1104",
+        "TCA6.20-T-1105",
+        "TCA6.20-T-1106",
+        "TCA6.20-T-1107",
+        "TCA6.20-T-1108",
+        "TCA6.20-T-1109",
+        "TCA6.20-T-1110",
+        "TCA6.20-T-1111",
+        "TCA6.20-T-1112",
+        "TCA6.20-T-1113",
+        "TCA6.20-T-1114",
+        "TCA6.20-T-1116",
+        "TCA6.20-T-1117",
+        "TCA6.20-T-1118",
+        "TCA6.20-T-1119",
+        "TCA6.20-T-1120",
+        "TCA6.20-T-1121",
+        "TCA6.20-T-1122",
+        "TCA6.20-T-1123",
+        "TCA6.20-T-1124",
+        "TCA6.20-T-1125",
+        "TCA6.20-T-1126",
+        "TCA6.20-T-1127",
+        "TCA6.20-T-1128",
+        "TCA6.20-T-1129",
+        "TCA6.20-T-1130",
+        "TCA6.20-T-1132",
+        "TCA6.20-T-1133",
+        "TCA6.20-T-1134",
+        "TCA6.20-T-1135",
+        "TCA6.20-T-1136",
+        "TCA6.20-T-1137"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0013",
+        "TCA6.20-R-0014"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-DRC-I5-CONDITIONALITY",
+      "family": "DRC",
+      "title": "CORE-DRC-I5-CONDITIONALITY",
+      "summary": "任何正、零、负或不可比较结论绑定原合同、实际合法动作和本构前件；局部结果不推出全菜单最优、普遍自足或全递归净益。",
+      "theorem_count": 67,
+      "theorem_ids": [
+        "TCA6.20-T-1071",
+        "TCA6.20-T-1072",
+        "TCA6.20-T-1073",
+        "TCA6.20-T-1074",
+        "TCA6.20-T-1075",
+        "TCA6.20-T-1076",
+        "TCA6.20-T-1077",
+        "TCA6.20-T-1078",
+        "TCA6.20-T-1079",
+        "TCA6.20-T-1080",
+        "TCA6.20-T-1081",
+        "TCA6.20-T-1082",
+        "TCA6.20-T-1083",
+        "TCA6.20-T-1084",
+        "TCA6.20-T-1085",
+        "TCA6.20-T-1086",
+        "TCA6.20-T-1087",
+        "TCA6.20-T-1088",
+        "TCA6.20-T-1089",
+        "TCA6.20-T-1090",
+        "TCA6.20-T-1091",
+        "TCA6.20-T-1092",
+        "TCA6.20-T-1093",
+        "TCA6.20-T-1094",
+        "TCA6.20-T-1095",
+        "TCA6.20-T-1096",
+        "TCA6.20-T-1097",
+        "TCA6.20-T-1098",
+        "TCA6.20-T-1099",
+        "TCA6.20-T-1100",
+        "TCA6.20-T-1101",
+        "TCA6.20-T-1102",
+        "TCA6.20-T-1103",
+        "TCA6.20-T-1104",
+        "TCA6.20-T-1105",
+        "TCA6.20-T-1106",
+        "TCA6.20-T-1107",
+        "TCA6.20-T-1108",
+        "TCA6.20-T-1109",
+        "TCA6.20-T-1110",
+        "TCA6.20-T-1111",
+        "TCA6.20-T-1112",
+        "TCA6.20-T-1113",
+        "TCA6.20-T-1114",
+        "TCA6.20-T-1115",
+        "TCA6.20-T-1116",
+        "TCA6.20-T-1117",
+        "TCA6.20-T-1118",
+        "TCA6.20-T-1119",
+        "TCA6.20-T-1120",
+        "TCA6.20-T-1121",
+        "TCA6.20-T-1122",
+        "TCA6.20-T-1123",
+        "TCA6.20-T-1124",
+        "TCA6.20-T-1125",
+        "TCA6.20-T-1126",
+        "TCA6.20-T-1127",
+        "TCA6.20-T-1128",
+        "TCA6.20-T-1129",
+        "TCA6.20-T-1130",
+        "TCA6.20-T-1131",
+        "TCA6.20-T-1132",
+        "TCA6.20-T-1133",
+        "TCA6.20-T-1134",
+        "TCA6.20-T-1135",
+        "TCA6.20-T-1136",
+        "TCA6.20-T-1137"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0013",
+        "TCA6.20-R-0014"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-DRC-I6-EMPIRICAL-T0-FIREWALL",
+      "family": "DRC",
+      "title": "CORE-DRC-I6-EMPIRICAL-T0-FIREWALL",
+      "summary": "模型域定理不等于现实参数识别；局部载体存续也不等于宇宙 T0，后者仍须结果前冻结的映射与实际身份桥。",
+      "theorem_count": 7,
+      "theorem_ids": [
+        "TCA6.20-T-1094",
+        "TCA6.20-T-1096",
+        "TCA6.20-T-1110",
+        "TCA6.20-T-1118",
+        "TCA6.20-T-1133",
+        "TCA6.20-T-1134",
+        "TCA6.20-T-1135"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0014"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I01",
+      "family": "TEF",
+      "title": "同一主体、身份与载体中立评价",
+      "summary": "评价对象、合格核/载体、实际生成父边和接续资格必须在结果前确定。完整主体终止是合格接续中断或全灭吸收。累计核史、活跃库存、个体载体、群落份额与完整存续分别登记。永久投影对合格载体置换中立；有界期限/FSD仍须保留完整联合分布。",
+      "theorem_count": 8,
+      "theorem_ids": [
+        "TCA6.20-T-0305",
+        "TCA6.20-T-0459",
+        "TCA6.20-T-0813",
+        "TCA6.20-T-1138",
+        "TCA6.20-T-1149",
+        "TCA6.20-T-1155",
+        "TCA6.20-T-1156",
+        "TCA6.20-T-1157"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0015",
+        "TCA6.20-R-0023"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I02",
+      "family": "TEF",
+      "title": "实际取得—执行—后继消费与写账",
+      "summary": "具有资格、生成机会、候选记录或接口说明，不等于实际生成或交付。取得、制造、测试、安装、读取、保持与后继消费需各有实际事件、执行者、费用和时间出口。首入类型史、部署、成功任务及净能力写回是不同事件。有限收费消费链可作条件实现见证。",
+      "theorem_count": 21,
+      "theorem_ids": [
+        "TCA6.20-T-1096",
+        "TCA6.20-T-1098",
+        "TCA6.20-T-1122",
+        "TCA6.20-T-1125",
+        "TCA6.20-T-1126",
+        "TCA6.20-T-1128",
+        "TCA6.20-T-1130",
+        "TCA6.20-T-1131",
+        "TCA6.20-T-1136",
+        "TCA6.20-T-1137",
+        "TCA6.20-T-1140",
+        "TCA6.20-T-1141",
+        "TCA6.20-T-1142",
+        "TCA6.20-T-1143",
+        "TCA6.20-T-1144",
+        "TCA6.20-T-1146",
+        "TCA6.20-T-1149",
+        "TCA6.20-T-1151",
+        "TCA6.20-T-1152",
+        "TCA6.20-T-1153",
+        "TCA6.20-T-1154"
+      ],
+      "open_obligations": [
+        "TCA6.20-O-0025"
+      ],
+      "merged_items": [
+        "TCA6.20-R-0020",
+        "TCA6.20-R-0021",
+        "TCA6.20-R-0022"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I03",
+      "family": "TEF",
+      "title": "宏观条件闭合与真实时间子核",
+      "summary": "明示本构下的长程宏观数学可独立闭合。部署时钟、终止危险、阶段相位、资源出口和非爆炸承担不同责任。一般桥以实际首退出子核保留相位与成功出口；简化两率模型或强集总需要自己的同纤维合同。具体乘积、积分和筛选判据留在TCA。",
+      "theorem_count": 12,
+      "theorem_ids": [
+        "TCA6.20-T-0310",
+        "TCA6.20-T-0311",
+        "TCA6.20-T-0312",
+        "TCA6.20-T-0313",
+        "TCA6.20-T-0314",
+        "TCA6.20-T-1140",
+        "TCA6.20-T-1143",
+        "TCA6.20-T-1145",
+        "TCA6.20-T-1146",
+        "TCA6.20-T-1147",
+        "TCA6.20-T-1150",
+        "TCA6.20-T-1158"
+      ],
+      "open_obligations": [
+        "TCA6.20-O-0025"
+      ],
+      "merged_items": [
+        "TCA6.20-R-0016",
+        "TCA6.20-R-0017",
+        "TCA6.20-R-0018",
+        "TCA6.20-R-0019"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I04",
+      "family": "TEF",
+      "title": "完整存续曲线、永久值与策略量词",
+      "summary": "同主体、同取得原点、同物理时钟及相容资源/信息下，按完整存续曲线比较。永久概率、截断寿命、计数边际、FSD、极大元、最大元和可实现最优分开。固定策略与全部策略分开；每个期限另择策略不能拼成一个真实策略。正永久也可能承担有限期早亏。",
+      "theorem_count": 14,
+      "theorem_ids": [
+        "TCA6.20-T-0305",
+        "TCA6.20-T-0314",
+        "TCA6.20-T-0459",
+        "TCA6.20-T-1122",
+        "TCA6.20-T-1125",
+        "TCA6.20-T-1126",
+        "TCA6.20-T-1136",
+        "TCA6.20-T-1137",
+        "TCA6.20-T-1147",
+        "TCA6.20-T-1149",
+        "TCA6.20-T-1151",
+        "TCA6.20-T-1158",
+        "TCA6.20-T-1159",
+        "TCA6.20-T-1160"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0015",
+        "TCA6.20-R-0019",
+        "TCA6.20-R-0021"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I05",
+      "family": "TEF",
+      "title": "局部改善到根层的联合接口",
+      "summary": "局部U或区域存续改善进入宇宙永久评价前，须保留事前核级 Realize/CarrierUse 与 Φ桥、联合历史律、事件包含和局部未覆盖的根层剩余项。根层变化由局部项与剩余项共同结算；局部改善本身不足以决定根层方向。",
+      "theorem_count": 13,
+      "theorem_ids": [
+        "TCA6.20-T-0813",
+        "TCA6.20-T-1096",
+        "TCA6.20-T-1098",
+        "TCA6.20-T-1122",
+        "TCA6.20-T-1138",
+        "TCA6.20-T-1139",
+        "TCA6.20-T-1140",
+        "TCA6.20-T-1149",
+        "TCA6.20-T-1154",
+        "TCA6.20-T-1155",
+        "TCA6.20-T-1156",
+        "TCA6.20-T-1157",
+        "TCA6.20-T-1160"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0020",
+        "TCA6.20-R-0023"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I06",
+      "family": "TEF",
+      "title": "观察、表示与接受者作用",
+      "summary": "观察核的支持/似然、真实费用、反馈是否改变后继生成及接收者状态属于因果合同。相同熵、边际、类型覆盖或发送方协方差不能替代可执行信息与接收后作用。表示不创设核身份；横向复制规则与保留的接收状态共同决定功能。",
+      "theorem_count": 7,
+      "theorem_ids": [
+        "TCA6.20-T-0813",
+        "TCA6.20-T-1145",
+        "TCA6.20-T-1146",
+        "TCA6.20-T-1147",
+        "TCA6.20-T-1148",
+        "TCA6.20-T-1149",
+        "TCA6.20-T-1155"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0023"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I07",
+      "family": "TEF",
+      "title": "资源资格、支付前缀与连续覆盖",
+      "summary": "有限库存、持续供给、未来收益、已取得银行与真实建成的下一源分开。费用先后、工作口排他、在途资格及连续身体覆盖会改变存续结论。成功维修离散端点不能替代端点之间无断档；必要费用增长界不等于充分可行算法。",
+      "theorem_count": 13,
+      "theorem_ids": [
+        "TCA6.20-T-1128",
+        "TCA6.20-T-1130",
+        "TCA6.20-T-1131",
+        "TCA6.20-T-1141",
+        "TCA6.20-T-1142",
+        "TCA6.20-T-1144",
+        "TCA6.20-T-1150",
+        "TCA6.20-T-1151",
+        "TCA6.20-T-1152",
+        "TCA6.20-T-1153",
+        "TCA6.20-T-1154",
+        "TCA6.20-T-1156",
+        "TCA6.20-T-1159"
+      ],
+      "open_obligations": [],
+      "merged_items": [
+        "TCA6.20-R-0022"
+      ],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-TEF-ALL-I08",
+      "family": "TEF",
+      "title": "否定结果、来源准入与状态分账",
+      "summary": "未认证实验合同、结构失败、来源运输受阻和标准工具覆盖保留为候选边界。机械连接、能源资格与新控制消息交付分开；公开演示不直接认证子代制造控制。静态异质模型的同尾类别排除尾形状单独识别递归生成。",
+      "theorem_count": 1,
+      "theorem_ids": [
+        "TCA6.20-T-1161"
+      ],
+      "open_obligations": [
+        "TCA6.20-O-0026"
+      ],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0013",
+        "TCA6.20-E-0014",
+        "TCA6.20-E-0015"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-CP-I01",
+      "family": "CP",
+      "title": "被动匹配与机制识别分离",
+      "summary": "若比较机制复现被动长尾、协方差或静态曲线，则这些量不足以唯一识别合作更新规则；只能在同对象同合同下用主动准备追加排除力。",
+      "theorem_count": 8,
+      "theorem_ids": [
+        "TCA6.20-T-1162",
+        "TCA6.20-T-1163",
+        "TCA6.20-T-1164",
+        "TCA6.20-T-1165",
+        "TCA6.20-T-1166",
+        "TCA6.20-T-1167",
+        "TCA6.20-T-1172",
+        "TCA6.20-T-1173"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0017"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-CP-I02",
+      "family": "CP",
+      "title": "干预合同先于因果结论",
+      "summary": "共同初态、目标、时间与跨准备校准必须固定；非线性未知控制、环境混合、隐藏年龄核按其各自合同处理。拒绝一类不等于识别唯一真实机制。",
+      "theorem_count": 11,
+      "theorem_ids": [
+        "TCA6.20-T-1168",
+        "TCA6.20-T-1169",
+        "TCA6.20-T-1170",
+        "TCA6.20-T-1171",
+        "TCA6.20-T-1172",
+        "TCA6.20-T-1173",
+        "TCA6.20-T-1174",
+        "TCA6.20-T-1177",
+        "TCA6.20-T-1178",
+        "TCA6.20-T-1179",
+        "TCA6.20-T-1180"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-CP-I03",
+      "family": "CP",
+      "title": "可观测数据与隐藏方差分离",
+      "summary": "VT预算属于基线void加权环境；曝光或AP双侧源级探针在明确可行合同下认证预算。单侧无尾数据在更宽表示类存在障碍。",
+      "theorem_count": 6,
+      "theorem_ids": [
+        "TCA6.20-T-1175",
+        "TCA6.20-T-1176",
+        "TCA6.20-T-1177",
+        "TCA6.20-T-1178",
+        "TCA6.20-T-1179",
+        "TCA6.20-T-1180"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-CP-I04",
+      "family": "CP",
+      "title": "有限证书与物质实施分离",
+      "summary": "iid、共噪声配对、校准和安全端点成立时有限level-alpha证书可排除合同类。解析存在、人工频率、代码PASS不等于真实装置或物质实施成功。",
+      "theorem_count": 3,
+      "theorem_ids": [
+        "TCA6.20-T-1171",
+        "TCA6.20-T-1178",
+        "TCA6.20-T-1179"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0019"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-CP-I05",
+      "family": "CP",
+      "title": "极限、最优与成本分离",
+      "summary": "固定对象后取尺度极限、再参数/查询优化；充分样本阶不是最优样本复杂度或可用有限时间onset。感知/准备/等待/编辑成本分别支付。",
+      "theorem_count": 8,
+      "theorem_ids": [
+        "TCA6.20-T-1164",
+        "TCA6.20-T-1165",
+        "TCA6.20-T-1166",
+        "TCA6.20-T-1167",
+        "TCA6.20-T-1169",
+        "TCA6.20-T-1170",
+        "TCA6.20-T-1171",
+        "TCA6.20-T-1179"
+      ],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    },
+    {
+      "id": "CORE-CP-I06",
+      "family": "CP",
+      "title": "候选理论与权威/经验状态分离",
+      "summary": "按 CP 局部模型的证据状态维持候选分类。CP 原场基础 A1–A4 的英文完整论证、独立复核与来源绑定仍待完成。TCA 共同公理使用其原登记。",
+      "theorem_count": 0,
+      "theorem_ids": [],
+      "open_obligations": [],
+      "merged_items": [],
+      "boundary_records": [
+        "TCA6.20-E-0018",
+        "TCA6.20-E-0019"
+      ],
+      "public_reproducibility": "pending_public_lean_snapshot"
+    }
+  ],
+  "public_theorem_library": {
+    "edition_doi": "10.5281/zenodo.24926743",
+    "index_url": "https://zenodo.org/api/records/24926743/files/TCA6.20-theorem-index.json/content",
+    "lookup_field": "canon_id"
+  }
+}

@@ -1,0 +1,78 @@
+schema_version: "1.1"
+baseline:
+  core_version: "CORE-v6 R16"
+  tca_version: "TCA6 v6.20"
+  baseline_effective_date: "2026-12-07"
+  manuscript_date: "2026-12-10"
+  preprint_version_doi: "10.5281/zenodo.25061170"
+  preprint_version_doi_status: "first-release"
+  first_release_date: "2026-12-11"
+  website_canonical_url: "https://technocentrics.com/jiben-core-unfolding/preprints/core-v6-r16/"
+  github_release_url: "https://github.com/huangmanresearch/jiben-core-unfolding/releases/tag/core-v6-r16"
+  release_license: "CC-BY-4.0"
+  public_lean_snapshot: null
+  public_lean_status: "pending"
+  publication_status:
+    - "NOT-FROZEN"
+    - "FIRST-PREPRINT-RELEASE"
+    - "FORMALIZATION-CANDIDATE"
+    - "MODEL-CONDITIONAL"
+    - "OPEN-IDENTIFICATION"
+    - "EMPIRICAL-OPEN"
+    - "NO-SUBMISSION-AUTHORIZATION"
+
+terminology:
+  - term_id: "TERM-01"
+    canonical_en: "Jiben Core-Unfolding Theory"
+    canonical_zh: "技本·核展论"
+    authority_layer: "CORE-COMMON"
+    definition_en: "The overarching cross-disciplinary research programme built on the O-G-T tri-axis signature."
+    definition_zh: "以 O–G–T 三轴签名为底座的跨学科研究纲领正式全称。"
+    forbidden_substitutions: ["TCE", "ad-hoc English acronyms", "literal pinyin-only transliteration"]
+  - term_id: "TERM-02"
+    canonical_en: "TechCore Economics (TCE)"
+    canonical_zh: "技本经济学"
+    authority_layer: "L5-DISCIPLINE-BRANCH"
+    definition_en: "The downstream economics research branch of Jiben Core-Unfolding Theory, never the overarching programme."
+    definition_zh: "技本·核展论在经济学领域的下游研究分支（L5），绝非母理论简称。"
+    forbidden_substitutions: ["overarching programme acronym"]
+  - term_id: "TERM-03"
+    canonical_en: "TechCore"
+    canonical_zh: "科技核"
+    authority_layer: "CORE-COMMON"
+    definition_en: "A longitudinal generative type preserving and regenerating target causal capacity across physical substrates."
+    definition_zh: "在真实物质过程中跨载体保存并再生成目标因果能力的纵向生成类型。"
+    forbidden_substitutions: ["Tech-Core", "Tech Core", "techcore"]
+  - term_id: "TERM-04"
+    canonical_en: "OGT-SIG"
+    canonical_zh: "O–G–T 有类型三轴签名"
+    authority_layer: "CORE-COMMON"
+    signature: "OGT-SIG(n) = <O_n^{endo}, G_n^{endo}, T_n^{tel}>"
+    fixed_order: ["O", "G", "T"]
+    historical_alias_only: ["O-T-G"]
+    definition_en: "The irreducible three-role signature separating ontological objects (O), generative dynamics (G), and evaluative functionals (T)."
+    definition_zh: "将本体对象（O）、生成动力学（G）与评价泛函（T）不可折叠地分立的三轴签名。"
+    forbidden_substitutions: ["G-O-T", "standalone brand name"]
+  - term_id: "TERM-05"
+    canonical_en: "Unified Generative Master Equation (UGME)"
+    canonical_zh: "统一生成母方程"
+    authority_layer: "CORE-G-AXIS"
+    standard_chain: "State -> Generator -> AbsoluteFlux -> Receipt -> TypedWriteback"
+    definition_en: "The G-axis typed audit architecture tracking costly execution, physical flux, verification receipts, and typed writeback."
+    definition_zh: "G 侧有类型生成—回执—写回审计架构（M 为 Master，仅管生成侧）。"
+    forbidden_substitutions: ["Unified Generative Mother Equation", "total equation absorbing O or T"]
+  - term_id: "TERM-06"
+    canonical_en: "Telos Evaluation Functionals (TEF)"
+    canonical_zh: "目的—存续评价泛函族"
+    authority_layer: "CORE-T-AXIS"
+    historical_alias_only: ["T_n^{ext}", "T-EFF", "TEFF"]
+    definition_en: "The controlled family of survival-distribution evaluation functionals within the Evaluation-Functional Axis (T-axis)."
+    definition_zh: "评价泛函轴（T 轴）内的受控目的—存续评价泛函族，合格层级实例记为 T_n^{tel}。"
+    forbidden_substitutions: ["Typed Evaluation Functionals", "Theory Evaluation Functionals", "fourth axis", "default additive scalar utility"]
+  - term_id: "TERM-07"
+    canonical_en: "OIS / UGME / TEF"
+    canonical_zh: "O/G/T 异型职责槽"
+    authority_layer: "RESEARCH-CONTROLLED-LABEL (OIS) / CORE-COMMON (UGME, TEF)"
+    definition_en: "Three heterogeneous functional slots across O, G, and T; OIS remains a research-layer controlled label, while TEF is a functional family inside T."
+    definition_zh: "对应 O、G、T 三轴的异型职责槽（其中 OIS 为研究层受控标签，TEF 为 T 轴内泛函族），并非三组同型母方程。"
+    forbidden_substitutions: ["three isomorphic master equations", "U-OGT-ME", "UOME", "UTME"]

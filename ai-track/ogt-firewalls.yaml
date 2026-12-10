@@ -1,0 +1,144 @@
+schema_version: "1.1"
+baseline:
+  core_version: "CORE-v6 R16"
+  tca_version: "TCA6 v6.20"
+  baseline_effective_date: "2026-12-07"
+  manuscript_date: "2026-12-10"
+  tca6_total_theorems: 1180
+  core_r16_thin_interfaces: 43
+  core_r16_deduplicated_referenced_theorems: 222
+  tca6_open_obligations_count: 26
+
+public_sorts:
+  - Meta
+  - Universe
+  - Occurrence
+  - OrdinaryTechCore
+  - ProcessCore
+  - Token
+  - Carrier
+  - ResolutionProfile
+  - DiachronicTechBody
+
+five_accounts:
+  - id: "Cl_spec"
+    meaning_en: "Formal deductive closure under a fixed signature"
+    meaning_zh: "固定签名下的形式可推演闭包"
+  - id: "Reach"
+    meaning_en: "Physically realizable reachability domain under resource constraints"
+    meaning_zh: "现实资源约束下的真实可达域"
+  - id: "Hist/CoreTypes"
+    meaning_en: "Actual cumulative ontological disclosure history and generated core library"
+    meaning_zh: "实际累计本体解蔽史与已生成核类型库"
+  - id: "Active"
+    meaning_en: "Currently operating configurations and active carrier inventory"
+    meaning_zh: "当前活跃配置与在役载体库存"
+  - id: "SurvivalLaw"
+    meaning_en: "Complete survival distribution law under a frozen subject and boundary"
+    meaning_zh: "冻结主体与边界下的完整存续分布律"
+
+five_library_states:
+  strict_non_implication: true
+  ordered_states:
+    - StoredOnt
+    - Active
+    - RecallEligible
+    - RecallFeasible
+    - RecallRealized
+  note_en: "Active is tracked both as an account of operating configurations and as a single-core library state; no state in this list unconditionally entails any later state."
+  note_zh: "五态严格分离，前项均不无条件推出后项（补全 RecallEligible，避免连写省略）。"
+
+atomic_non_implications:
+  - id: "FW-01"
+    antecedent: "Qcert or Cl_spec"
+    non_consequent: "ActualGen"
+    positive_rule_en: "Qualification certificates, recipes, formal closure, or code existence do not entail actual physical generation."
+    positive_rule_zh: "资格证、配方、形式闭包或代码存在不等于已实际物理生成与交付。"
+  - id: "FW-02a"
+    antecedent: "StoredOnt"
+    non_consequent: "Active"
+    positive_rule_en: "Historical generation stored in the ontological library does not entail current active carrier instantiation."
+    positive_rule_zh: "历史上曾生成并入库，不等于当前存在活跃载体。"
+  - id: "FW-02b"
+    antecedent: "StoredOnt or RecallEligible"
+    non_consequent: "RecallFeasible or RecallRealized"
+    positive_rule_en: "Library membership or prerequisite eligibility does not entail finite-cost reconstructibility or actual recall."
+    positive_rule_zh: "在库或满足前置资格，不等于当前有限代价内调用可行或已现实调用。"
+  - id: "FW-03a"
+    antecedent: "ExpansionFSD"
+    non_consequent: "SurvivalFSD"
+    positive_rule_en: "Dominating copy expansion does not imply full-horizon survival FSD for the same frozen subject."
+    positive_rule_zh: "拷贝扩张分布占优不推出同主体全期限存续曲线一阶随机占优。"
+  - id: "FW-03b"
+    antecedent: "Local SurvivalFSD"
+    non_consequent: "Cosmic T_0 Improvement"
+    positive_rule_en: "Local subject or regional survival improvement does not imply cosmic T_0 improvement without a pre-registered bridge Phi_{Gamma->U} and root-residual settlement."
+    positive_rule_zh: "局部主体或区域存续改善在缺乏事前冻结运输桥与根层剩余项结算前，不推出宇宙 T_0 改善。"
+  - id: "FW-04"
+    antecedent: "Dynamical extremum (Least Action / Free Energy minimum)"
+    non_consequent: "T-axis Evaluation (T_n^{tel})"
+    positive_rule_en: "Physical action and dynamical attractors belong to G-side generation, not T-side evaluation (G_n != T_n^{tel})."
+    positive_rule_zh: "物理最小作用量与自由能极值属于 G 侧动力学，不自动构成 T 侧评价。"
+  - id: "FW-05"
+    antecedent: "Sigma_0 or SharedTelosSchema(n,m)"
+    non_consequent: "Deduced T_0 or T_n^{tel} = T_0"
+    positive_rule_en: "Meta-axioms do not deduce T_0, and sharing an O-relative telos schema across levels never equates local and cosmic evaluations."
+    positive_rule_zh: "总公理不演绎推出目的公理；共享评价型式不消除层级身份差异。"
+  - id: "FW-06"
+    antecedent: "SharedTypedSyntax"
+    non_consequent: "StrictBioEconIsomorphism"
+    positive_rule_en: "Shared O-G-T syntax or equation similarity never proves strict biological-economic dynamical isomorphism."
+    positive_rule_zh: "共享 O–G–T 语法或方程同形不等于生物与经济系统严格动力学同构。"
+  - id: "FW-07"
+    antecedent: "OneProjectionClosure"
+    non_consequent: "FullSystemClosure"
+    positive_rule_en: "Closure of a single projection (such as an equilibrium curve or passive tail) does not certify full execution closure."
+    positive_rule_zh: "单一投影闭合不认证完整执行状态闭合。"
+  - id: "FW-08"
+    antecedent: "QVI/VI/MCP or Equilibrium"
+    non_consequent: "GEExists / UniqueGE / Stability / Welfare or T_0"
+    positive_rule_en: "Equilibrium representation, existence, uniqueness, stability, and welfare/survival are strictly separated gates."
+    positive_rule_zh: "一般均衡表示、存在、唯一、稳定与福利或存续评价逐级严格隔离。"
+  - id: "FW-09"
+    antecedent: "Information (Shannon entropy / bare bits)"
+    non_consequent: "CoreQual"
+    positive_rule_en: "Bare bits and prior entropy do not carry causal sufficiency, physical execution, or constitutive material exemplars."
+    positive_rule_zh: "裸比特与先验熵不自动具备因果充分性、物理执行力与构成性范本。"
+  - id: "FW-10"
+    antecedent: "Death[O_n]"
+    non_consequent: "Failure_m^{surv} (m != n)"
+    positive_rule_en: "Death of a lower-level carrier does not entail upper-level survival failure without a specified cross-level bridge."
+    positive_rule_zh: "下层载体死亡不无桥外推为上层系统存续失败。"
+  - id: "FW-11"
+    antecedent: "H_0 / Survival Dominance"
+    non_consequent: "NormativeLicense"
+    positive_rule_en: "Survival distribution dominance never automatically authorizes coercion, individual sacrifice, or distributional privilege."
+    positive_rule_zh: "存续分布占优不自动授权政治强制、牺牲个体权利或分配特权。"
+  - id: "FW-12"
+    antecedent: "InternalFormalClosure or Lean PASS"
+    non_consequent: "EmpiricalIdentification"
+    positive_rule_en: "Internal proved conditional theorems and Lean verification certify model-internal logic only, never real-world empirical identification."
+    positive_rule_zh: "内部数学定理与 Lean 核证只认证模型内逻辑，不替代现实经验识别。"
+
+public_open_obligation_groups:
+  note_en: "Six high-level public research obligation groups summarizing the programme's unresolved gaps (distinct from the 26 granular TCA6 v6.20 O-items)."
+  note_zh: "面向外部研究者的六大公开开放义务组（与 TCA6 v6.20 内部登记的 26 条细粒度 O 项分账）。"
+  groups:
+    - id: "PUB-OPEN-01"
+      name: "OPEN-IDENTIFICATION (Non-Engineering Granularity)"
+      status: "OPEN"
+    - id: "PUB-OPEN-02"
+      name: "T0-MEASURE-OPEN (Single-Universe Infinite-Horizon Measure)"
+      status: "OPEN"
+    - id: "PUB-OPEN-03"
+      name: "Cross-Scale Transport Phi_{Gamma->U} & CausalAlignment(G,T)"
+      status: "OPEN"
+    - id: "PUB-OPEN-04"
+      name: "Meta-Grounding Trilemma & Subjective Consciousness (Qualia)"
+      status: "OPEN"
+    - id: "PUB-OPEN-05"
+      name: "Empirical Evidence Packages & Dual-Domain Preloaded-Baseline Blind Tests"
+      status: "OPEN"
+    - id: "PUB-OPEN-06"
+      name: "Microscopic ActualCoreify Emergence Rate Dynamics"
+      status: "OPEN"

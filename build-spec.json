@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "baseline": "CORE-v6 R16 / TCA6 v6.20",
+  "pdf_engine": "xelatex",
+  "pandoc_flags": [
+    "--pdf-engine=xelatex",
+    "-V",
+    "CJKmainfont=Songti SC",
+    "-V",
+    "mainfont=Songti SC",
+    "-V",
+    "sansfont=Heiti SC",
+    "-V",
+    "monofont=PingFang SC",
+    "-V",
+    "geometry:margin=1.6cm",
+    "-V",
+    "fontsize=10pt",
+    "-V",
+    "colorlinks=true",
+    "--toc",
+    "--toc-depth=2"
+  ],
+  "first_release_scope": [
+    "human-track/技本·核展论_公共最小核_Minimal_Public_Kernel_R16_20261210.md",
+    "human-track/技本·核展论_公共最小核_Minimal_Public_Kernel_R16_20261210.pdf",
+    "human-track/Jiben_Core_Unfolding_Theory_Minimal_Public_Kernel_R16_EN_20261210.md",
+    "human-track/Jiben_Core_Unfolding_Theory_Minimal_Public_Kernel_R16_EN_20261210.pdf",
+    "human-track/技本·核展论_基础理论形式核心与跨学科接口_H-L2_R16_20261210.md",
+    "human-track/技本·核展论_基础理论形式核心与跨学科接口_H-L2_R16_20261210.pdf",
+    "human-track/Jiben_Core_Unfolding_Theory_Foundations_Formal_Core_and_Interfaces_H-L2_R16_EN_20261210.md",
+    "human-track/Jiben_Core_Unfolding_Theory_Foundations_Formal_Core_and_Interfaces_H-L2_R16_EN_20261210.pdf",
+    "ai-track/llms.txt",
+    "ai-track/ssot-terminology.yaml",
+    "ai-track/ogt-firewalls.yaml",
+    "ai-track/faq.yaml",
+    "ai-track/tca6-v6.20-summary-index.json"
+  ],
+  "pdf_unicode_fallback": {
+    "when": "Markdown contains U+219B",
+    "latex_header": "\\usepackage{newunicodechar}\n\\newfontfamily\\RArrows{Menlo}\n\\newunicodechar{↛}{{\\RArrows\\char\"219B}}\n"
+  }
+}
