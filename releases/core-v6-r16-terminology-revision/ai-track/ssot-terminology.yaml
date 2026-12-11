@@ -1,0 +1,206 @@
+---
+schema_version: '1.2'
+baseline:
+  core_version: CORE-v6 R16
+  tca_version: TCA6 v6.20
+  baseline_effective_date: '2026-12-07'
+  manuscript_date: '2026-12-10'
+  preprint_version_doi: 10.5281/zenodo.25076269
+  preprint_version_doi_status: published-version
+  website_canonical_url: https://technocentrics.com/jiben-core-unfolding/preprints/core-v6-r16-terminology-revision/
+  github_release_url: https://github.com/huangmanresearch/jiben-core-unfolding/releases/tag/core-v6-r16-terminology-revision
+  publication_date: '2026-12-11'
+  release_license: CC-BY-4.0
+  public_lean_snapshot: 
+  public_lean_status: pending
+  publication_status:
+  - NOT-FROZEN
+  - TERMINOLOGY-REVISION
+  - FORMALIZATION-CANDIDATE
+  - MODEL-CONDITIONAL
+  - OPEN-IDENTIFICATION
+  - EMPIRICAL-OPEN
+  - NO-SUBMISSION-AUTHORIZATION
+  previous_preprint_version_doi: 10.5281/zenodo.25061170
+  editorial_revision_date: '2026-12-11'
+terminology:
+- term_id: TERM-01
+  canonical_en: Jiben Core-Unfolding Theory
+  canonical_zh: 技本·核展论
+  authority_layer: CORE-COMMON
+  definition_en: The overarching cross-disciplinary research programme built on the O-G-T tri-axis signature.
+  definition_zh: 以 O–G–T 三轴签名为底座的跨学科研究纲领正式全称。
+  forbidden_substitutions:
+  - TCE
+  - Jiben Hezhan Lun
+  - ad-hoc English acronyms
+  naming_source_locator: "§零：正式组合全称；§零之四"
+  english_name_status: adopted-working-translation-unfrozen
+  related_terms:
+  - TERM-08
+  - TERM-09
+- term_id: TERM-02
+  canonical_en: TechCore Economics
+  canonical_zh: 技本经济学
+  authority_layer: L5-DISCIPLINE-BRANCH
+  definition_en: The downstream economics research branch of Jiben Core-Unfolding Theory, never the overarching programme.
+  definition_zh: 技本·核展论在经济学领域的下游研究分支（L5），绝非母理论简称。
+  forbidden_substitutions:
+  - overarching programme acronym
+  naming_source_locator: "§十三：经济学投影层命名"
+  abbreviation: TCE
+- term_id: TERM-03
+  canonical_en: TechCore
+  canonical_zh: 科技核
+  authority_layer: CORE-COMMON
+  definition_en: A longitudinal generative type preserving and regenerating target causal capacity across physical substrates.
+  definition_zh: 在真实物质过程中跨载体保存并再生成目标因果能力的纵向生成类型。
+  forbidden_substitutions:
+  - Tech-Core
+  - Tech Core
+  - techcore
+  naming_source_locator: "§零：核心本体对象；§一"
+  english_plural: TechCores
+- term_id: TERM-04
+  canonical_en: O–G–T Typed Tri-Axial Signature
+  canonical_zh: O–G–T 有类型三轴签名
+  authority_layer: CORE-COMMON
+  signature: OGTsig(n) = <O_n:ObjSig_n, G_n:DynSig_n, T_n:EvalSig_n>
+  fixed_order:
+  - O
+  - G
+  - T
+  historical_alias_only:
+  - O-T-G
+  definition_en: The irreducible three-role signature separating ontological objects (O), generative dynamics (G), and evaluative functionals (T).
+  definition_zh: 将本体对象（O）、生成动力学（G）与评价泛函（T）不可折叠地分立的三轴签名。
+  forbidden_substitutions:
+  - G-O-T
+  - standalone brand name
+  naming_source_locator: "§零：三轴联合记号；§零之一"
+  abbreviation: OGT-SIG
+  r16_public_notation: OGT-SIG(n) = <O_n^{endo}, G_n^{endo}, T_n^{tel}>
+  axis_terms:
+  - TERM-10
+  - TERM-11
+  - TERM-12
+- term_id: TERM-05
+  canonical_en: Unified Generative Master Equation
+  canonical_zh: 科技核协作统一母方程
+  authority_layer: CORE-G-AXIS
+  standard_chain: State -> Generator -> AbsoluteFlux -> Receipt -> TypedWriteback
+  definition_en: The G-axis typed audit architecture tracking costly execution, physical flux, verification receipts, and typed writeback.
+  definition_zh: 生成机制轴上的有类型生成、绝对通量、收据与写账架构，M 指 Master。
+  forbidden_substitutions:
+  - Unified Generative Mother Equation
+  - total equation absorbing O or T
+  naming_source_locator: "§零：核心母方程／架构；§零之四"
+  short_zh:
+  - 统一生成母方程
+  abbreviation: UGME
+  english_name_status: working-translation-unfrozen
+- term_id: TERM-06
+  canonical_en: Telos Evaluation Functionals
+  canonical_zh: 目的—存续评价泛函族
+  authority_layer: CORE-T-AXIS
+  historical_alias_only:
+  - T-EFF
+  - TEFF
+  definition_en: The controlled family of survival-distribution evaluation functionals within the Evaluation-Functional Axis (T-axis).
+  definition_zh: 评价泛函轴（T 轴）内的受控目的—存续评价泛函族，合格层级实例记为 T_n^{tel}。
+  forbidden_substitutions:
+  - Typed Evaluation Functionals
+  - Theory Evaluation Functionals
+  - fourth axis
+  - default additive scalar utility
+  naming_source_locator: "§零：T 轴；§零之三"
+  abbreviation: TEF
+  parent_term: TERM-12
+  historical_notation_only:
+  - T_n^{ext}
+  active_instance_notation: T_n^{tel}
+- term_id: TERM-07
+  canonical_en: OIS / UGME / TEF
+  canonical_zh: O/G/T 异型职责槽
+  authority_layer: RESEARCH-CONTROLLED-LABEL (OIS) / CORE-COMMON (UGME, TEF)
+  definition_en: Three heterogeneous functional slots across O, G, and T; OIS remains a research-layer controlled label, while TEF is a functional family inside T.
+  definition_zh: 对应 O、G、T 三轴的异型职责槽（其中 OIS 为研究层受控标签，TEF 为 T 轴内泛函族），并非三组同型母方程。
+  forbidden_substitutions:
+  - three isomorphic master equations
+  - U-OGT-ME
+  - UOME
+  - UTME
+  naming_source_locator: "§零之二及零之二点五"
+  related_terms:
+  - TERM-13
+  - TERM-05
+  - TERM-06
+- term_id: TERM-08
+  canonical_zh: 技本论
+  canonical_en: Jiben Theory
+  authority_layer: UMBRELLA-BRAND
+  naming_source_locator: "§零：学派／上位品牌"
+  definition_zh: 上位品牌。
+  definition_en: Umbrella brand.
+  english_name_status: research-working-translation
+- term_id: TERM-09
+  canonical_zh: 核展论
+  canonical_en: Core-Unfolding Theory
+  authority_layer: CORE-COMMON
+  naming_source_locator: "§零：核心公理体系简称"
+  definition_zh: 核心公理体系 Σ₀ 及其 O₀/G₀/T₀ 投影的简称。
+  definition_en: Short name for the core axiomatic system Σ₀ and its O₀/G₀/T₀ projections.
+- term_id: TERM-10
+  canonical_zh: 本体身份轴
+  canonical_en: Ontological-Identity Axis
+  authority_layer: CORE-O-AXIS
+  naming_source_locator: "§零：O 轴；§零之一"
+  definition_zh: 登记对象的类型资格、身份和承载关系。
+  definition_en: Records object type eligibility, identity and realization relations.
+  abbreviation: O
+- term_id: TERM-11
+  canonical_zh: 生成机制轴
+  canonical_en: Generative-Mechanism Axis
+  authority_layer: CORE-G-AXIS
+  naming_source_locator: "§零：G 轴；§零之一"
+  definition_zh: 描述生成元、动力学和现实生成机制。
+  definition_en: Describes generators, dynamics and realized generation.
+  abbreviation: G
+- term_id: TERM-12
+  canonical_zh: 评价泛函轴
+  canonical_en: Evaluation-Functional Axis
+  authority_layer: CORE-T-AXIS
+  naming_source_locator: "§零：T 轴；§零之三"
+  definition_zh: 承载对合格历史或结果施加存续排序的有类型评价。
+  definition_en: Provides typed evaluation for survival orderings of admissible histories or outcomes.
+  abbreviation: T
+  related_terms:
+  - TERM-06
+- term_id: TERM-13
+  canonical_zh: 本体身份判定型式
+  canonical_en: Ontological-Identity Schema
+  authority_layer: RESEARCH-CONTROLLED-LABEL
+  naming_source_locator: "§零：O 轴形式内容候选标签"
+  definition_zh: 标记已登记、已类型化的 O 轴内容。
+  definition_en: Labels registered, typed content within the O-axis.
+  abbreviation: OIS
+  parent_term: TERM-10
+  naming_status: research-controlled-candidate-label
+- term_id: TERM-14
+  canonical_zh: HBOM 纤维模型
+  canonical_en: HBOM fiber model
+  authority_layer: RESEARCH-MODEL-NAME
+  naming_source_locator: "§七之一：整个研究框架"
+  definition_zh: 历史研究模型总名。
+  definition_en: Name of the historical research model.
+  abbreviation: HBOM
+  historical_alias_only:
+  - HBOM–CU
+  forbidden_substitutions:
+  - HBOM–FB as the framework name
+naming_source:
+  title: 术语表_技本·核展论_O-G-T 三轴_UGME_命名体系 SSOT
+  version: v0.21
+  sha256: b857579abe8461d6feaba751db2e13841cbcc1a7cb03bb30aff9452b059d8538
+  scope: Names and usage statuses for the public R16 manuscripts and companion materials
+  disposition: Local source for terminology verification

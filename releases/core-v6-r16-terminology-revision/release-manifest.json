@@ -1,0 +1,52 @@
+{
+  "title": "Jiben Core-Unfolding Theory: Foundations, Formal Core, and Cross-Disciplinary Interfaces (CORE-v6 R16 / TCA6 v6.20)",
+  "version": "CORE-v6 R16 / TCA6 v6.20 — SSOT terminology revision",
+  "version_doi": "10.5281/zenodo.25076269",
+  "previous_version_doi": "10.5281/zenodo.25061170",
+  "concept_doi": "10.5281/zenodo.25061169",
+  "publication_date": "2026-12-11",
+  "license": "CC-BY-4.0",
+  "website": "https://technocentrics.com/jiben-core-unfolding/preprints/core-v6-r16-terminology-revision/",
+  "github_release": "https://github.com/huangmanresearch/jiben-core-unfolding/releases/tag/core-v6-r16-terminology-revision",
+  "public_lean_status": "pending",
+  "pdf_acceptance": {
+    "Jiben_Core_Unfolding_Theory_Foundations_Formal_Core_and_Interfaces_H-L2_R16_EN_20261210.pdf": {
+      "pages": 21,
+      "appendix_starts_on": 9
+    },
+    "Jiben_Core_Unfolding_Theory_Minimal_Public_Kernel_R16_EN_20261210.pdf": {
+      "pages": 2
+    },
+    "技本·核展论_公共最小核_Minimal_Public_Kernel_R16_20261210.pdf": {
+      "pages": 2
+    },
+    "技本·核展论_基础理论形式核心与跨学科接口_H-L2_R16_20261210.pdf": {
+      "pages": 23,
+      "appendix_starts_on": 9
+    }
+  },
+  "primary_file": "human-track/Jiben_Core_Unfolding_Theory_Foundations_Formal_Core_and_Interfaces_H-L2_R16_EN_20261210.pdf",
+  "naming_source": {
+    "title": "术语表_技本·核展论_O-G-T 三轴_UGME_命名体系 SSOT",
+    "version": "v0.21",
+    "sha256": "b857579abe8461d6feaba751db2e13841cbcc1a7cb03bb30aff9452b059d8538",
+    "scope": "Names and usage statuses for the public R16 manuscripts and companion materials",
+    "disposition": "Local source for terminology verification"
+  },
+  "files": {
+    "human-track/技本·核展论_公共最小核_Minimal_Public_Kernel_R16_20261210.md": "43eff7a2732aaf9f4eafe40ba6ced253054a3d1da110cfe748e7a4d5f383c9e1",
+    "human-track/技本·核展论_公共最小核_Minimal_Public_Kernel_R16_20261210.pdf": "4ef2423f3193519d7a2beb7d382f3057bd4f51e17fefb289b3709e435ea0362e",
+    "human-track/Jiben_Core_Unfolding_Theory_Minimal_Public_Kernel_R16_EN_20261210.md": "0d1e4768a3c90ca7668c49f39a0a3f31397184b22fb08eef4a72799d815966ca",
+    "human-track/Jiben_Core_Unfolding_Theory_Minimal_Public_Kernel_R16_EN_20261210.pdf": "57b0817020b57ba9ba0f62f5e15e4efb8af41f0921a1dd040c02cf0a74b66bc8",
+    "human-track/技本·核展论_基础理论形式核心与跨学科接口_H-L2_R16_20261210.md": "9a564e53ada95fb25b3f793ff7479244c903741ea1af704451a7c63c1524df89",
+    "human-track/技本·核展论_基础理论形式核心与跨学科接口_H-L2_R16_20261210.pdf": "db40db9982420956ee91f85fdefbf180dae32d58f1aaaca835d9d89a7eadef4e",
+    "human-track/Jiben_Core_Unfolding_Theory_Foundations_Formal_Core_and_Interfaces_H-L2_R16_EN_20261210.md": "eb2fc79473efc5135832457afbab77414bb5e2557241d52f610fc1c83d89aa05",
+    "human-track/Jiben_Core_Unfolding_Theory_Foundations_Formal_Core_and_Interfaces_H-L2_R16_EN_20261210.pdf": "b204a396ce4975c29905cffae9c40ced1682ac9181ed85053fc79a76c7d7d20f",
+    "ai-track/llms.txt": "531620be87904857a2402f8beaadb0e73f4af7130d65c645c8f690f9cf4a2dc5",
+    "ai-track/ssot-terminology.yaml": "47ad532af634cc8ba5ff9a9b4396318785e7b5848451b8877c27ef7513884a7b",
+    "ai-track/ogt-firewalls.yaml": "bc3efa6618637592e5478ff32ad54f4baeb20f5f40b4f079b25d544e274426ac",
+    "ai-track/faq.yaml": "5dfc69af7ed67043baf5ba2f0a0945757090875f2622438f18ac109f58a25afe",
+    "ai-track/tca6-v6.20-summary-index.json": "b678bc791ce9581b2dce4d9ceaeb82c4d1b3144cb3f6d9b0103dc325012106fe",
+    "CITATION.txt": "b7979769f544e33308d7ffd4e0e56dc483ee3cbd5a1323298205df87a8432044"
+  }
+}

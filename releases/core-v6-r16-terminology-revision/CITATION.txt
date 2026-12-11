@@ -1,0 +1,6 @@
+Huang, M. (2026). Jiben Core-Unfolding Theory: Foundations, Formal Core, and Cross-Disciplinary Interfaces (CORE-v6 R16 / TCA6 v6.20) (SSOT terminology revision). Zenodo. https://doi.org/10.5281/zenodo.25076269
+First edition: https://doi.org/10.5281/zenodo.25061170
+All versions: https://doi.org/10.5281/zenodo.25061169
+Canonical reading page: https://technocentrics.com/jiben-core-unfolding/preprints/core-v6-r16-terminology-revision/
+GitHub release: https://github.com/huangmanresearch/jiben-core-unfolding/releases/tag/core-v6-r16-terminology-revision
+License: CC BY 4.0

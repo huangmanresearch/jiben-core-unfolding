@@ -1,0 +1,36 @@
+# Jiben Core-Unfolding Theory (技本·核展论)
+
+> A cross-disciplinary research programme that distinguishes how systems are individuated (O-axis), how they are generated under explicit resource costs (G-axis), and how their full survival distributions are evaluated (T-axis).
+> Baseline: CORE-v6 R16 / TCA6 v6.20 (baseline_effective_date: 2026-12-07; manuscript_date: 2026-12-10).
+> Publication status: NOT-FROZEN / TERMINOLOGY-REVISION / EMPIRICAL-OPEN / NO-SUBMISSION-AUTHORIZATION.
+
+## Identity & Terminology Boundaries
+- **Jiben Theory (技本论)** names the umbrella brand. **Core-Unfolding Theory (核展论)** is the short name for the core axiomatic system. **Jiben Core-Unfolding Theory (技本·核展论)** is the working English title of the full programme.
+- **TechCore (科技核)** preserves and regenerates target causal capacity across substrates. The plural is **TechCores**. **TechCore Economics (TCE, 技本经济学)** is the L5 economics branch.
+- **O–G–T Typed Tri-Axial Signature (OGT-SIG)** uses the fixed order **Ontological-Identity Axis (O)**, **Generative-Mechanism Axis (G)** and **Evaluation-Functional Axis (T)**.
+- **Ontological-Identity Schema (OIS)** is a controlled research-layer candidate label for typed content within O.
+- **Unified Generative Master Equation (UGME)** is the working English name of **科技核协作统一母方程**. The G-axis chain is State → Generator → AbsoluteFlux → Receipt → TypedWriteback. M stands for Master.
+- **Telos Evaluation Functionals (TEF, 目的—存续评价泛函族)** is a family within the Evaluation-Functional Axis. T-EFF and TEFF are historical lookup aliases.
+
+## Evidence Availability & Theorem Denominators
+- **Version DOI**: https://doi.org/10.5281/zenodo.25076269. **First edition**: https://doi.org/10.5281/zenodo.25061170.
+- **Website**: https://technocentrics.com/jiben-core-unfolding/preprints/core-v6-r16-terminology-revision/
+- **GitHub release**: https://github.com/huangmanresearch/jiben-core-unfolding/releases/tag/core-v6-r16-terminology-revision
+- **TCA6 v6.20 internal registry**: 1,180 conditional results (135 registered as full Lean-verified, 9 as revised Lean-verified, 1,036 as reviewed mathematical proofs); 26 open obligations (`O`), 24 merged items (`R`), 19 boundary records (`E`).
+- **CORE-v6 R16 thin interfaces**: 43 conditional thin interfaces referencing 222 deduplicated theorems across interfaces (after expanding merged targets).
+- **Public Lean 4 build snapshot**: `pending` (not yet publicly hosted for independent external build verification).
+- **Cross-scale transport (`Phi_{Gamma -> U}`), `T_0` probability measure, and non-engineering `TechCore` identification**: `OPEN`.
+
+## Human-Facing Manuscripts (Paths Relative to `ai-track/` Directory)
+> This terminology revision contains the bilingual foundational paper, quick guides and companion data. The comparative manuscript (H-L3) has a separate edition.
+
+- [H-L1 Public Quick Guide (EN)](../human-track/Jiben_Core_Unfolding_Theory_Minimal_Public_Kernel_R16_EN_20261210.md): 2-page entry guide (O–G–T, one worked example, status boundaries, reading map).
+- [H-L1 Public Quick Guide (ZH)](../human-track/技本·核展论_公共最小核_Minimal_Public_Kernel_R16_20261210.md): Chinese counterpart.
+- [H-L2 Foundational Preprint (EN)](../human-track/Jiben_Core_Unfolding_Theory_Foundations_Formal_Core_and_Interfaces_H-L2_R16_EN_20261210.md): Primary foundational manuscript with philosophical defenses, five verifiable formal proposition groups, conditional interfaces, and open obligations.
+- [H-L2 Foundational Preprint (ZH)](../human-track/技本·核展论_基础理论形式核心与跨学科接口_H-L2_R16_20261210.md): Chinese counterpart.
+
+## Machine-Readable Companion Files (Same Directory: `ai-track/`)
+- [SSOT Terminology Dictionary](./ssot-terminology.yaml): Canonical names, stable IDs, bilingual definitions, and prohibited substitutions.
+- [O–G–T Firewalls & Open Obligations](./ogt-firewalls.yaml): Atomic non-implication pairs, nine public sorts, five accounts, five library states, and open obligations.
+- [Bilingual Retrieval FAQ](./faq.yaml): Direct positive answers and misconception corrections for RAG and LLM grounding.
+- [TCA6 v6.20 Thin-Interface Index](./tca6-v6.20-summary-index.json): 43 CORE-v6 R16 interfaces with theorem denominators and open-item pointers.
