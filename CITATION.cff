@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite the Zenodo edition used and the relevant identifier or section."
+type: dataset
+title: "Jiben Core-Unfolding Theory: Common Theoretical Framework / 技本·核展论共同理论纲领"
+authors:
+  - family-names: Huang
+    given-names: Man
+    orcid: "https://orcid.org/0009-0003-3809-5105"
+version: "CORE R24"
+doi: "10.5281/zenodo.25796755"
+date-released: 2026-12-30
+url: "https://zenodo.org/records/25796755"
+license: CC-BY-4.0
+repository-code: "https://github.com/huangmanresearch/jiben-core-unfolding"
+preferred-citation:
+  type: book
+  title: "Jiben Core-Unfolding Theory: Common Theoretical Framework / 技本·核展论共同理论纲领"
+  authors:
+    - family-names: Huang
+      given-names: Man
+      orcid: "https://orcid.org/0009-0003-3809-5105"
+  edition: "CORE R24"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25796755"
+  url: "https://zenodo.org/records/25796755"
