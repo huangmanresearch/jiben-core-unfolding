@@ -1,5 +1,7 @@
 # Jiben Core-Unfolding Theory: Common Theoretical Framework · 技本·核展论共同理论纲领
 
+[Jiben Theory](https://github.com/huangmanresearch/jiben-theory) · [技本论总导航](https://github.com/huangmanresearch/jiben-theory/blob/main/README.zh-CN.md) · [Editions · 三库版本](https://github.com/huangmanresearch/jiben-theory/blob/main/RELEASES.md)
+
 **CORE R24** · Huang, Man / 黄漫 · 2026-12-30 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 [Version DOI · 版本 DOI](https://doi.org/10.5281/zenodo.25796755) · [All versions · 全部版本](https://doi.org/10.5281/zenodo.25061169) · [Zenodo](https://zenodo.org/records/25796755)
