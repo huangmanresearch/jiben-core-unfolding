@@ -1,0 +1,27 @@
+{
+  "id": 25897426,
+  "doi": "10.5281/zenodo.25897426",
+  "conceptdoi": "10.5281/zenodo.25061169",
+  "state": "done",
+  "metadata": {
+    "title": "Jiben Core-Unfolding Theory: Common Theoretical Framework",
+    "version": "2027.1.0",
+    "publication_date": "2027-01-02",
+    "access_right": "open",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "creators": [
+      {
+        "name": "Huang, Man"
+      }
+    ]
+  },
+  "files": [
+    {
+      "key": "JBT-00001258_技本·核展论共同理论纲领_2027.1.0_EN-ZH.md",
+      "size": 827217,
+      "checksum": "md5:462ebcd3911c36beefd56d8b7df3a0fc"
+    }
+  ]
+}
